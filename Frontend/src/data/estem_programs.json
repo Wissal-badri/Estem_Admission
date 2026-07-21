@@ -1,0 +1,436 @@
+[
+  {
+    "id": "licence_sciences_gestion",
+    "nom": "Licence en Sciences de Gestion",
+    "catégorie": "Licence",
+    "description": "Formation pluridisciplinaire en gestion, comptabilité, finance et management opérationnel pour former les futurs cadres d'entreprises.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Admission après étude de dossier pour tous types de baccalauréats.",
+    "prérequis": "Baccalauréat toutes filières.",
+    "compétences développées": [
+      "Gestion d'entreprise et comptabilité générale",
+      "Analyse financière et budgétaire",
+      "Principes de management et organisation des équipes",
+      "Marketing fondamental et étude de marché"
+    ],
+    "matières principales": [
+      "Comptabilité générale et analytique",
+      "Microéconomie et macroéconomie",
+      "Statistiques et mathématiques de gestion",
+      "Droit des affaires",
+      "Management stratégique"
+    ],
+    "débouchés": [
+      "Adjoint de direction",
+      "Chargé de clientèle banque/assurance",
+      "Assistant en ressources humaines",
+      "Analyste de gestion junior"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["gestion", "management", "business", "commerce", "administration", "entreprise", "licence"]
+  },
+  {
+    "id": "licence_droit_affaires",
+    "nom": "Licence en Droit des Affaires",
+    "catégorie": "Licence",
+    "description": "Acquérir les fondamentaux du droit appliqués aux entreprises afin d'assurer leur sécurité juridique et réglementaire.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Admission sur dossier pour tous types de baccalauréats.",
+    "prérequis": "Baccalauréat toutes filières.",
+    "compétences développées": [
+      "Analyse et rédaction de contrats commerciaux",
+      "Conseil juridique aux entreprises",
+      "Gestion des contentieux et litiges d'affaires",
+      "Conformité réglementaire et droit du travail"
+    ],
+    "matières principales": [
+      "Droit civil et des obligations",
+      "Droit commercial",
+      "Droit des sociétés",
+      "Fiscalité des entreprises",
+      "Droit du travail"
+    ],
+    "débouchés": [
+      "Juriste d'entreprise junior",
+      "Collaborateur de cabinet d'avocats ou de notaire",
+      "Conseiller juridique en cabinet de conseil",
+      "Responsable conformité"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["droit", "affaires", "juridique", "contrat", "conformité", "avocat", "entreprise", "licence"]
+  },
+  {
+    "id": "licence_ebusiness_marketing",
+    "nom": "Licence en E-Business & Marketing",
+    "catégorie": "Licence",
+    "description": "Formation axée sur le marketing digital, le commerce électronique et la communication numérique pour répondre aux défis de la transition digitale.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Ouvert à tous types de baccalauréats après examen du dossier.",
+    "prérequis": "Baccalauréat toutes filières.",
+    "compétences développées": [
+      "Conception et exécution de stratégies marketing digital",
+      "Gestion de sites e-commerce et optimisation SEO/SEM",
+      "Animation de communautés sur les réseaux sociaux (Community Management)",
+      "Analyse de données Web et KPIs de vente"
+    ],
+    "matières principales": [
+      "Marketing fondamental et comportement du consommateur",
+      "Stratégies E-Commerce et logistique",
+      "Webmarketing et publicité en ligne (Google Ads, Social Ads)",
+      "Création de contenu digital et outils graphiques",
+      "Analyse d'audience et web analytics"
+    ],
+    "débouchés": [
+      "Chargé de projet marketing digital",
+      "Traffic manager",
+      "Community manager",
+      "Responsable de site e-commerce junior"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["marketing", "digital", "e-business", "e-commerce", "commerce", "publicité", "communication", "licence"]
+  },
+  {
+    "id": "licence_finance_banque_assurance",
+    "nom": "Licence en Finance, Banque et Assurance",
+    "catégorie": "Licence",
+    "description": "Préparer les étudiants aux métiers de la finance d'entreprise, du secteur bancaire et des compagnies d'assurance.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Sélection sur dossier, ouvert à tous les baccalauréats.",
+    "prérequis": "Baccalauréat toutes filières.",
+    "compétences développées": [
+      "Évaluation financière d'entreprises et projets",
+      "Commercialisation de produits bancaires et d'assurance",
+      "Gestion des risques financiers et des portefeuilles clients",
+      "Compréhension des marchés financiers et de la réglementation"
+    ],
+    "matières principales": [
+      "Finance d'entreprise et diagnostic financier",
+      "Techniques bancaires et de crédit",
+      "Droit et économie des assurances",
+      "Marchés financiers et instruments de placement",
+      "Mathématiques financières"
+    ],
+    "débouchés": [
+      "Conseiller clientèle en banque ou assurance",
+      "Assistant contrôleur de gestion",
+      "Analyste crédit junior",
+      "Gestionnaire de portefeuille clients"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["finance", "banque", "assurance", "comptabilité", "investissement", "crédit", "licence"]
+  },
+  {
+    "id": "licence_transport_logistique",
+    "nom": "Licence en Transport & Logistique",
+    "catégorie": "Licence",
+    "description": "Former des professionnels capables de piloter la chaîne logistique globale (Supply Chain) et d'organiser les opérations de transport de marchandises.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Examen de dossier pour tout titulaire d'un baccalauréat.",
+    "prérequis": "Baccalauréat toutes filières.",
+    "compétences développées": [
+      "Optimisation des flux physiques de marchandises et d'informations",
+      "Gestion et organisation des entrepôts et des stocks",
+      "Planification des transports nationaux et internationaux",
+      "Négociation de contrats de transport et achats de prestations"
+    ],
+    "matières principales": [
+      "Introduction à la Supply Chain Management",
+      "Gestion des stocks et entreposage",
+      "Réglementation et douanes du transport international",
+      "Calcul des coûts de transport",
+      "Outils informatiques de gestion logistique (ERP)"
+    ],
+    "débouchés": [
+      "Responsable d'exploitation de transport",
+      "Logisticien d'entreprise",
+      "Gestionnaire des approvisionnements ou de stocks",
+      "Agent de transit / Commissionnaire de transport international"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["logistique", "transport", "supply chain", "transit", "stocks", "achats", "import-export", "licence"]
+  },
+  {
+    "id": "pge_business_school",
+    "nom": "Programme Grande École (PGE) - Business School",
+    "catégorie": "Grande École",
+    "description": "Parcours d'excellence d'une durée de 5 ans avec double diplomation internationale et opportunités d'échange. Le programme prépare aux postes de haute direction.",
+    "durée": "5 ans (10 semestres)",
+    "conditions d'admission": "Admission après examen de dossier et entretien de motivation. Accessible après le Baccalauréat (1ère année) ou via passerelles (2ème, 3ème, ou 4ème années).",
+    "prérequis": "Baccalauréat toutes filières pour l'accès en 1ère année. Diplômes intermédiaires (Bac+2, Bac+3) correspondants pour les accès parallèles.",
+    "compétences développées": [
+      "Définition et pilotage de stratégies d'entreprise globales",
+      "Management interculturel et leadership d'équipes",
+      "Expertise avancée en Finance de marché, Droit des affaires ou Marketing Digital selon la spécialisation",
+      "Négociation commerciale et développement international"
+    ],
+    "matières principales": [
+      "Sciences de gestion et acquisition des fondamentaux",
+      "Management stratégique international",
+      "Spécialisation Finance (Comptabilité, Contrôle & Audit, Ingénierie Financière)",
+      "Spécialisation Droit (Droit et Finance de l'Entreprise)",
+      "Spécialisation Marketing (Marketing Digital & Stratégies Numériques)"
+    ],
+    "débouchés": [
+      "Directeur financier / Auditeur / Contrôleur de gestion",
+      "Directeur ou responsable marketing digital / chef de marque",
+      "Consultant en stratégie d'entreprise / Juriste d'affaires d'envergure internationale",
+      "Entrepreneur / Fondateur de startup"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["pge", "grande école", "master", "finance", "cca", "droit", "marketing", "leadership", "commerce"]
+  },
+  {
+    "id": "licence_genie_informatique",
+    "nom": "Licence en Génie Informatique",
+    "catégorie": "Licence",
+    "description": "Acquérir les bases théoriques et pratiques de l'informatique pour être opérationnel dans le développement logiciel, les systèmes et réseaux.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Sélection sur dossier, recommandé pour les baccalauréats scientifiques et techniques.",
+    "prérequis": "Baccalauréat scientifique ou technique.",
+    "compétences développées": [
+      "Conception et codage d'applications logicielles (Web, Mobile, Bureau)",
+      "Administration et configuration de réseaux informatiques",
+      "Modélisation et requêtage de bases de données relationnelles",
+      "Application des notions fondamentales de cybersécurité"
+    ],
+    "matières principales": [
+      "Algorithmique et langages de programmation (C, C++, Java, Python)",
+      "Bases de données (SQL, NoSQL)",
+      "Architecture des réseaux informatiques (modèle OSI, TCP/IP)",
+      "Systèmes d'exploitation (Linux, Windows Server)",
+      "Développement Web (HTML, CSS, JavaScript, PHP)"
+    ],
+    "débouchés": [
+      "Développeur d'applications junior",
+      "Technicien ou administrateur réseaux de premier niveau",
+      "Webmaster / Développeur Web",
+      "Support technique informatique"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["informatique", "génie informatique", "développement", "réseau", "base de données", "web", "programmation", "licence"]
+  },
+  {
+    "id": "licence_genie_civil",
+    "nom": "Licence en Génie Civil & Ingénierie de Construction",
+    "catégorie": "Licence",
+    "description": "Former des professionnels capables d'assurer le suivi technique de projets de construction et de collaborer avec les ingénieurs en génie civil.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Dossier scientifique obligatoire, recommandé pour baccalauréats scientifiques ou techniques.",
+    "prérequis": "Baccalauréat scientifique ou technique.",
+    "compétences développées": [
+      "Lecture et modélisation de plans de bâtiment (DAO/BIM)",
+      "Suivi de chantiers de construction de petite à moyenne envergure",
+      "Calculs de métrés et devis de travaux",
+      "Application des normes de sécurité et réglementations thermiques/acoustiques"
+    ],
+    "matières principales": [
+      "Dessin technique et outils CAO/DAO (AutoCAD)",
+      "Matériaux de construction et mécanique des fluides",
+      "Résistance des matériaux (RDM) et structures",
+      "Gestion et planification de chantier",
+      "Topographie et géotechnique"
+    ],
+    "débouchés": [
+      "Conducteur de travaux junior",
+      "Dessinateur-projeteur en bureau d'études",
+      "Technicien de laboratoire BTP",
+      "Chef de chantier de bâtiment ou travaux publics"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["génie civil", "bâtiment", "construction", "btp", "chantier", "travaux", "licence"]
+  },
+  {
+    "id": "licence_genie_industriel",
+    "nom": "Licence en Génie Industriel",
+    "catégorie": "Licence",
+    "description": "Optimiser la performance industrielle par le pilotage des processus de production, la gestion de la qualité et la maintenance industrielle.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Dossier scientifique obligatoire, recommandé pour baccalauréats scientifiques ou techniques.",
+    "prérequis": "Baccalauréat scientifique ou technique.",
+    "compétences développées": [
+      "Gestion et ordonnancement de lignes de production industrielle",
+      "Mise en place de démarches d'amélioration continue (Lean Management)",
+      "Planification de la maintenance préventive et corrective",
+      "Gestion de la qualité produit et respect des normes ISO"
+    ],
+    "matières principales": [
+      "Gestion de la production et ordonnancement",
+      "Maintenance industrielle et GMAO",
+      "Qualité, hygiène, sécurité et environnement (QHSE)",
+      "Automatismes industriels et capteurs",
+      "Méthodes d'amélioration continue (5S, Kaizen)"
+    ],
+    "débouchés": [
+      "Technicien méthode et ordonnancement",
+      "Animateur ou assistant qualité industrielle",
+      "Technicien supérieur de maintenance",
+      "Chef d'équipe de production"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["génie industriel", "production", "méthode", "qualité", "maintenance", "industrie", "licence"]
+  },
+  {
+    "id": "ingenieur_systemes_reseaux",
+    "nom": "Ingénieur d'État en Systèmes, Réseaux, Sécurité & Cloud Infrastructure",
+    "catégorie": "Cycle d'Ingénieur",
+    "description": "Cycle supérieur formant des ingénieurs d'excellence en cybersécurité, virtualisation de serveurs et conception d'infrastructures Cloud. Possibilité de double diplomation avec l'Université Savoie Mont Blanc.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Admission après les 2 années de classes préparatoires intégrées de l'ESTEM ou par voie de passerelles pour les titulaires d'une licence ou bac+2 informatique (sur concours/dossier).",
+    "prérequis": "Bac+2 scientifique/technique ou Classes Préparatoires aux Grandes Écoles.",
+    "compétences développées": [
+      "Conception et sécurisation d'architectures réseaux d'entreprise complexes",
+      "Mise en œuvre d'infrastructures Cloud privées/publiques et conteneurisation",
+      "Audit de sécurité informatique et réponses aux cyberattaques",
+      "Administration système avancée de serveurs d'entreprise (Linux/Windows)"
+    ],
+    "matières principales": [
+      "Cybersécurité offensive et défensive (cryptographie, pentest)",
+      "Réseaux d'opérateurs et routage avancé (BGP, OSPF)",
+      "Virtualisation et Cloud Computing (AWS, Azure, Docker, Kubernetes)",
+      "Systèmes distribués et haute disponibilité",
+      "Management de projets IT et ITIL"
+    ],
+    "débouchés": [
+      "Ingénieur cybersécurité / Consultant en sécurité informatique",
+      "Architecte Cloud et Cloud Engineer",
+      "Ingénieur systèmes et réseaux d'entreprise",
+      "Administrateur d'infrastructure informatique d'envergure"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["informatique", "ingénieur", "systèmes", "réseaux", "sécurité", "cybersécurité", "cloud", "virtualisation", "savoie mont blanc"]
+  },
+  {
+    "id": "ingenieur_sciences_donnees",
+    "nom": "Ingénieur d'État en Sciences de Données & Développement Informatique",
+    "catégorie": "Cycle d'Ingénieur",
+    "description": "Parcours d'élite axé sur le développement de logiciels complexes, le Big Data, l'intelligence artificielle, l'analyse prédictive et la science des données.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Admission après prépa intégrée ou par passerelles sélectives pour les détenteurs de diplômes scientifiques (Bac+2/Bac+3).",
+    "prérequis": "Bac+2/Bac+3 en informatique, mathématiques ou physique.",
+    "compétences développées": [
+      "Conception et implémentation de modèles de Machine Learning et Deep Learning",
+      "Architectures de stockage et de traitement massif de données (Big Data)",
+      "Développement de logiciels avec des pratiques de génie logiciel modernes (CI/CD)",
+      "Analytique prédictive et visualisation de données complexes"
+    ],
+    "matières principales": [
+      "Machine Learning, Deep Learning et Intelligence Artificielle",
+      "Écosystème Big Data (Hadoop, Spark, Kafka)",
+      "Génie logiciel avancé et patrons de conception (Design Patterns)",
+      "Développement Full-Stack (Node.js, React, architectures microservices)",
+      "Bases de données avancées et data warehousing"
+    ],
+    "débouchés": [
+      "Data Scientist / Data Analyst / Data Engineer",
+      "Ingénieur en Intelligence Artificielle",
+      "Ingénieur d'études et développement logiciel",
+      "Chef de projet technique Big Data"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["informatique", "ingénieur", "data science", "big data", "intelligence artificielle", "ia", "machine learning", "développement", "génie logiciel"]
+  },
+  {
+    "id": "ingenieur_genie_civil",
+    "nom": "Ingénieur d'État en Génie Civil (Bâtiments, Ponts & Chaussées)",
+    "catégorie": "Cycle d'Ingénieur",
+    "description": "Formation de haut niveau accréditée par la CTI/CAMES, préparant à la conception, le calcul et le suivi des grands projets d'infrastructures de BTP. Double diplomation disponible avec ISA BTP et partenariats avec ESTP et CHEC Paris.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Admission après prépa intégrée ou par voie de passerelles (concours et dossier) pour titulaires de diplômes scientifiques ou techniques équivalents (Bac+2/Bac+3).",
+    "prérequis": "Bac+2 scientifique/technique ou Classes Préparatoires.",
+    "compétences développées": [
+      "Conception géométrique de structures et calcul de structures en béton armé/précontraint",
+      "Dimensionnement des ponts, routes et ouvrages d'art",
+      "Études de sol, fondations et génie parasismique",
+      "Management de projets de construction et modélisation BIM"
+    ],
+    "matières principales": [
+      "Calcul des structures par éléments finis",
+      "Béton armé et béton précontraint (Eurocodes)",
+      "Mécanique des sols et géotechnique avancée",
+      "Hydraulique urbaine et assainissement",
+      "Planification et management de chantiers complexes"
+    ],
+    "débouchés": [
+      "Ingénieur structure en bureau d'études",
+      "Directeur / Conducteur de travaux de grands chantiers BTP",
+      "Ingénieur d'études géotechniques ou d'ouvrages d'art",
+      "Ingénieur contrôle technique de construction"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["ingénieur", "génie civil", "bâtiments", "ponts", "chaussées", "cames", "isa btp", "estp", "chec", "construction", "btp"]
+  },
+  {
+    "id": "ingenieur_genie_industriel",
+    "nom": "Ingénieur d'État en Génie Industriel",
+    "catégorie": "Cycle d'Ingénieur",
+    "description": "Former des ingénieurs aptes à optimiser la production, gérer des chaînes d'approvisionnement globales et concevoir des systèmes industriels innovants.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Sélection sur concours et dossier pour les Bac+2/3 scientifiques, ou recrutement direct depuis la prépa intégrée de l'ESTEM.",
+    "prérequis": "Classes préparatoires ou Bac+2 en sciences/technologies.",
+    "compétences développées": [
+      "Modélisation et simulation de flux de production industrielle",
+      "Management global de la Supply Chain nationale et internationale",
+      "Gestion de la maintenance industrielle avancée et sécurité",
+      "Amélioration de la productivité via les démarches Six Sigma et Lean"
+    ],
+    "matières principales": [
+      "Recherche opérationnelle et optimisation de flux",
+      "Management de projet industriel et gestion financière",
+      "Systèmes automatisés de production et robotique",
+      "Ergonomie et sécurité industrielle",
+      "Lean Manufacturing et amélioration de la qualité"
+    ],
+    "débouchés": [
+      "Ingénieur méthode et industrialisation",
+      "Ingénieur Supply Chain / Responsable logistique globale",
+      "Directeur de production en usine",
+      "Consultant en excellence opérationnelle"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["ingénieur", "génie industriel", "production", "logistique", "supply chain", "lean", "industrie"]
+  },
+  {
+    "id": "ingenieur_genie_financier",
+    "nom": "Ingénieur d'État en Génie Financier (Finance & Data Science)",
+    "catégorie": "Cycle d'Ingénieur",
+    "description": "Une formation hybride unique combinant la finance quantitative, la modélisation mathématique et l'intelligence artificielle appliquée à la finance de marché et d'entreprise.",
+    "durée": "3 ans (6 semestres)",
+    "conditions d'admission": "Sélection rigoureuse pour les titulaires de diplômes scientifiques avec de fortes bases en mathématiques et programmation.",
+    "prérequis": "Bac+2 / Bac+3 scientifique (Mathématiques, Physique, Informatique) ou Classes Préparatoires.",
+    "compétences développées": [
+      "Modélisation mathématique de produits financiers et évaluation des risques",
+      "Développement d'algorithmes de trading quantitatif",
+      "Analyse quantitative de données financières (Financial Data Science)",
+      "Ingénierie financière avancée pour la gestion d'actifs"
+    ],
+    "matières principales": [
+      "Calcul stochastique et mathématiques financières",
+      "Gestion quantitative des risques de marché et crédit",
+      "Programmation Python pour la finance quantitative",
+      "Intelligence Artificielle et Machine Learning appliqués à la finance",
+      "Finance d'entreprise avancée et fusions-acquisitions"
+    ],
+    "débouchés": [
+      "Ingénieur financier quantitatif (Quant)",
+      "Analyste de risques en banque d'investissement",
+      "Trader quantitatif / Gestionnaire de portefeuille",
+      "Consultant en services financiers"
+    ],
+    "frais": "Disponible sur demande",
+    "campus": "Casablanca",
+    "mots-clés": ["ingénieur", "génie financier", "finance", "data science", "quant", "modélisation", "banque", "mathématiques"]
+  }
+]

@@ -1,0 +1,744 @@
+{
+  "faq": [
+    {
+      "id": 1,
+      "question": "Qu'est-ce qu'ESTEM ?",
+      "keywords": [
+        "estem",
+        "ecole",
+        "présentation"
+      ],
+      "answer": [
+        "Bienvenue à l'ESTEM",
+        "",
+        "L'ESTEM (École Supérieure de Technologie, d'Économie et de Management) est un établissement privé d'enseignement supérieur au Maroc. Ses diplômes sont reconnus et accrédités par l'État, garantissant une formation conforme aux standards nationaux.",
+        "",
+        "L'ESTEM regroupe :",
+        "• Une École d'Ingénieurs, proposant des formations dans les domaines des technologies et de l'ingénierie.",
+        "• Une Business School, spécialisée en management, finance, marketing et commerce.",
+        "• Des Classes Préparatoires, préparant les étudiants aux concours des grandes écoles.",
+        "",
+        "Grâce à son approche professionnalisante, ses partenariats avec les entreprises et son accompagnement personnalisé, l'ESTEM prépare ses étudiants à réussir leur parcours académique et leur carrière professionnelle."
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Quelles filières proposez-vous ?",
+      "keywords": [
+        "filières",
+        "formations",
+        "spécialités"
+      ],
+      "answer": "Nous proposons quatre grands pôles de formation à l'ESTEM. Lequel vous intéresse ?",
+      "options": [
+        "Classes préparatoires",
+        "Licences",
+        "École d'ingénieurs",
+        "Business School"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Quels sont les diplômes acceptés ?",
+      "keywords": [
+        "bac",
+        "diplôme",
+        "admission",
+        "diplômes acceptés",
+        "baccalauréat",
+        "bac+2",
+        "bac+3",
+        "bac+4",
+        "conditions"
+      ],
+      "answer": [
+        "Nous acceptons les candidatures des étudiants titulaires d'un **Baccalauréat**, **Bac+2**, **Bac+3** ou **Bac+4**, à condition que leurs diplômes soient **reconnus et accrédités par l'État** et qu'ils correspondent à la filière demandée."
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Quels documents sont nécessaires ?",
+      "keywords": [
+        "documents",
+        "pièces",
+        "dossier",
+        "fournir"
+      ],
+      "answer": [
+        "L'admission se fait **sur étude de dossier**.",
+        "",
+        "### Si vous êtes bachelier :",
+        "Vous devez déposer :",
+        "• Votre baccalauréat.",
+        "• Vos relevés de notes.",
+        "",
+        "### Si vous êtes titulaire d'un Bac+2, Bac+3 ou Bac+4 :",
+        "Vous devez déposer :",
+        "• Votre baccalauréat.",
+        "• Votre diplôme post-bac.",
+        "• Vos relevés de notes.",
+        "",
+        "Pour déposer votre dossier, cliquez sur le bouton **« Déposer ma candidature »** et importez les documents demandés.",
+        "",
+        "Une fois votre dossier étudié et validé, vous recevrez un **e-mail de confirmation d'admission**."
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Y a-t-il un concours d'admission ?",
+      "keywords": [
+        "concours",
+        "test",
+        "entretien",
+        "examen",
+        "admission"
+      ],
+      "answer": [
+        "Non. L'admission se fait **uniquement sur étude de dossier**.",
+        "",
+        "Après le dépôt de votre candidature, votre dossier sera examiné par la commission d'admission. Vous recevrez ensuite un e-mail vous informant de la décision."
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Quels sont les tarifs ?",
+      "keywords": [
+        "prix",
+        "coût",
+        "frais",
+        "tarif",
+        "tarifs"
+      ],
+      "answer": "Nous, l'école ESTEM, avons trois formations : Cours du jour, Cours weekend et soir, plus Prépas. Vous êtes intéressé(e) par laquelle ?",
+      "options": [
+        "Tarifs Cours du Jour",
+        "Tarifs Weekend & Soir",
+        "Tarifs Prépas"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Existe-t-il des facilités de paiement ?",
+      "keywords": [
+        "paiement",
+        "mensualité",
+        "financement",
+        "facilité",
+        "échelonné",
+        "prix",
+        "payer",
+        "modalités"
+      ],
+      "answer": [
+        "Oui. L'ESTEM propose plusieurs modalités de paiement :",
+        "",
+        "• Paiement en une seule fois.",
+        "• Paiement échelonné par trimestre.",
+        "",
+        "Pour toute demande particulière, notre service administratif reste à votre disposition."
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Les diplômes sont-ils reconnus ?",
+      "keywords": [
+        "reconnaissance",
+        "accréditation",
+        "diplôme",
+        "reconnus",
+        "état",
+        "accrédités"
+      ],
+      "answer": [
+        "Oui. Tous les diplômes délivrés par l'ESTEM sont **reconnus et accrédités par l'État**, conformément à la réglementation en vigueur.",
+        "",
+        "Vous pouvez également consulter les arrêtés de reconnaissance publiés au **Bulletin Officiel (Journal Officiel)**."
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Y a-t-il des stages ?",
+      "keywords": [
+        "stage",
+        "entreprise",
+        "stages",
+        "pfe",
+        "mémoire"
+      ],
+      "answer": [
+        "Oui. Les stages sont obligatoires en **3ᵉ année** et en **5ᵉ année**. Leur durée correspond généralement aux **trois derniers mois** de l'année universitaire.",
+        "",
+        "• **Si vous êtes salarié ou fonctionnaire**, vous pouvez effectuer votre stage au sein de votre entreprise. Vous devrez fournir une **attestation de travail** et réaliser un **projet ou un mémoire en lien avec votre activité professionnelle**.",
+        "• **Si vous n'êtes pas en activité**, vous devrez effectuer un stage dans une entreprise d'accueil.",
+        "",
+        "### L'entreprise intégrée à la formation",
+        "",
+        "Tout au long de votre parcours, le **Service Stage** vous accompagne dans la construction de votre projet professionnel.",
+        "",
+        "L'ESTEM organise également de nombreux événements tels que le **Forum Stages, PFE & Emplois**, des conférences et des rencontres avec des entreprises afin de faciliter l'obtention de stages et l'insertion professionnelle."
+      ]
+    },
+    {
+      "id": 14,
+      "question": "Comment contacter l'école ?",
+      "keywords": [
+        "contact",
+        "téléphone",
+        "email",
+        "contacter",
+        "téléphoner",
+        "appeler",
+        "mail"
+      ],
+      "answer": [
+        "Vous pouvez contacter l'ESTEM :",
+        "",
+        "• **Téléphones :** 06 62 21 17 10 / 06 62 02 99 19 / 05 22 26 02 60",
+        "• **E-mail :** admission@estem.ma"
+      ]
+    },
+    {
+      "id": 15,
+      "question": "Où se situe le campus ?",
+      "keywords": [
+        "adresse",
+        "campus",
+        "localisation",
+        "où",
+        "situe",
+        "carte"
+      ],
+      "answer": [
+        "Le campus de l'ESTEM est situé à **Casablanca**.",
+        "",
+        "📍 **Localisation :**",
+        "[Lien Google Maps](https://maps.app.goo.gl/QQ24dw7nLJJ2nAc96)"
+      ]
+    },
+    {
+      "id": 16,
+      "question": "Y a-t-il une résidence étudiante ?",
+      "keywords": [
+        "logement",
+        "résidence",
+        "étudiante",
+        "dormir",
+        "habiter",
+        "loyer"
+      ],
+      "answer": [
+        "Oui. L'ESTEM propose plusieurs solutions de logement situées à environ **15 minutes à pied du campus**.",
+        "",
+        "### Résidences disponibles",
+        "",
+        "• **Cité Universitaire Ziraoui** : entre **1 700 DH et 5 000 DH** par mois.",
+        "• **Roudani II** : entre **1 250 DH et 1 500 DH** par mois.",
+        "• **Hassan II** : entre **1 250 DH et 1 500 DH** par mois.",
+        "",
+        "### Contact pour la réservation",
+        "",
+        "• **WhatsApp / Téléphone :** 06 62 02 26 48",
+        "• **Téléphone fixe :** 05 22 26 02 60",
+        "• **E-mail :** logement@estem.ma"
+      ]
+    },
+    {
+      "id": 17,
+      "question": "Puis-je visiter le campus ?",
+      "keywords": [
+        "visite",
+        "campus",
+        "visiter",
+        "rendez-vous",
+        "rdv"
+      ],
+      "answer": [
+        "Oui. Vous pouvez visiter le campus sur rendez-vous afin de découvrir les locaux, rencontrer l'équipe pédagogique et obtenir toutes les informations sur les formations.",
+        "",
+        "Pour prendre rendez-vous, contactez-nous :",
+        "",
+        "• **Téléphones :** 06 62 21 17 10 / 06 62 02 99 19 / 05 22 26 02 60",
+        "• **E-mail :** admission@estem.ma"
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Quand débute la rentrée ?",
+      "keywords": [
+        "rentrée",
+        "début des cours",
+        "débute",
+        "commence",
+        "date"
+      ],
+      "answer": [
+        "La rentrée universitaire a généralement lieu **au mois de septembre ou d'octobre**.",
+        "",
+        "La date exacte vous sera communiquée après la validation définitive de votre inscription."
+      ]
+    },
+    {
+      "id": 141,
+      "question": "Tarifs Cours du Jour",
+      "keywords": [],
+      "answer": "Voici la grille tarifaire pour nos Cours du Jour :",
+      "attachment": {
+        "name": "TARIFS ESTEM Cours Jours.pdf",
+        "url": "/tarifs/TARIFS ESTEM Cours Jours.pdf"
+      }
+    },
+    {
+      "id": 142,
+      "question": "Tarifs Weekend & Soir",
+      "keywords": [],
+      "answer": "Voici la grille tarifaire pour nos Cours Weekend & Soir :",
+      "attachment": {
+        "name": "TARIFS ESTEM Cours Weekend & Soir .pdf",
+        "url": "/tarifs/TARIFS ESTEM Cours Weekend & Soir .pdf"
+      }
+    },
+    {
+      "id": 143,
+      "question": "Tarifs Prépas",
+      "keywords": [],
+      "answer": "Voici la grille tarifaire pour nos Classes Prépas :",
+      "attachment": {
+        "name": "TARIFS PREPAS DHS.pdf",
+        "url": "/tarifs/TARIFS PREPAS DHS.pdf"
+      }
+    },
+    {
+      "id": 241,
+      "question": "École d'ingénieurs",
+      "keywords": [],
+      "answer": "Pour l'École d'ingénieurs, quel est votre niveau d'études actuel ?",
+      "options": [
+        "Bachelier (Ingénierie)",
+        "Bac+2 (Ingénierie)",
+        "Bac+3 (Ingénierie)",
+        "Bac+4 (Ingénierie)"
+      ]
+    },
+    {
+      "id": 242,
+      "question": "Business School",
+      "keywords": [],
+      "answer": "Pour la Business School, quel est votre niveau d'études actuel ?",
+      "options": [
+        "Bachelier (Business)",
+        "Bac+2 (Business)",
+        "Bac+3 (Business)",
+        "Bac+4 (Business)"
+      ]
+    },
+    {
+      "id": 243,
+      "question": "Classes préparatoires",
+      "keywords": [],
+      "answer": [
+        "Les **Classes Préparatoires de l'ESTEM** s'adressent aux bacheliers qui souhaitent intégrer les grandes écoles d'ingénieurs ou de commerce, au Maroc ou à l'international.",
+        "",
+        "Nous proposons quatre filières :",
+        "",
+        "ICON_CHART **Prépas Économiques**",
+        "• ECG (Économique et Commerciale Générale)",
+        "• ECT (Économique et Commerciale Technologique)",
+        "",
+        "ICON_SCIENCE **Prépas Scientifiques**",
+        "• MPSI (Mathématiques, Physique et Sciences de l'Ingénieur)",
+        "• MP (Mathématiques et Physique)",
+        "",
+        "### Pourquoi choisir les Classes Préparatoires de l'ESTEM ?",
+        "",
+        "ICON_CHECK Un enseignement assuré par des professeurs expérimentés.",
+        "ICON_CHECK Un accompagnement pédagogique personnalisé.",
+        "ICON_CHECK Une préparation intensive aux concours.",
+        "ICON_CHECK D'excellents résultats d'intégration dans les grandes écoles au Maroc et en France.",
+        "ICON_CHECK Reconnues parmi les prépas marocaines les plus performantes.",
+        "ICON_CHECK Un environnement d'études moderne au sein du campus ESTEM.",
+        "",
+        "Si vous souhaitez en savoir plus sur les conditions d'admission, les programmes ou les débouchés, je serai ravi de vous renseigner."
+      ]
+    },
+    {
+      "id": 244,
+      "question": "Licences",
+      "keywords": [],
+      "answer": [
+        "**Les Licences de l'ESTEM (Bac+3)**",
+        "",
+        "Nous proposons un large éventail de licences professionnalisantes pour vous préparer rapidement au marché du travail :",
+        "",
+        "ICON_CHART **Pôle Management & Business**",
+        "• Sciences de Gestion",
+        "• Droit des Affaires",
+        "• E-Business & Marketing",
+        "• Finance, Banque et Assurance",
+        "• Transport & Logistique",
+        "",
+        "ICON_SCIENCE **Pôle Ingénierie & Technologies**",
+        "• Génie Informatique",
+        "• Génie Civil & Ingénierie de Construction",
+        "• Génie Industriel",
+        "",
+        "Souhaitez-vous des détails sur l'une de ces licences ou sur les conditions d'admission ?"
+      ]
+    },
+    {
+      "id": 2421,
+      "question": "Bachelier (Business)",
+      "keywords": [],
+      "answer": [
+        "**ESTEM Business School**",
+        "",
+        "L'ESTEM Business School propose des formations reconnues et accréditées par l'État, conçues pour former les futurs managers, entrepreneurs et experts en gestion.",
+        "",
+        "ICON_GRAD **Programme Grande École (Bac+5)**",
+        "",
+        "Accessible après le baccalauréat, ce programme se déroule sur 5 ans et permet de choisir l'une des spécialisations suivantes :",
+        "",
+        "ICON_FINANCE **Finance**",
+        "• Comptabilité, Contrôle et Audit (CCA) (en double diplomation avec l'Université Le Mans - France)",
+        "• Ingénierie Financière",
+        "",
+        "ICON_LAW **Droit**",
+        "• Droit et Finance d'Entreprise (en double diplomation avec l'Université Jean Moulin Lyon 3 - France)",
+        "",
+        "ICON_CHART **Marketing**",
+        "• Marketing Digital et Stratégies Numériques",
+        "",
+        "*À noter : Les doubles diplômes sont accessibles uniquement aux étudiants inscrits en cours du jour pendant toute la formation.*",
+        "",
+        "ICON_GRAD **Licences Professionnelles (Bac+3)**",
+        "",
+        "Les Licences Professionnelles sont reconnues par l'État et sont accessibles après le baccalauréat.",
+        "",
+        "**Spécialisations proposées :**",
+        "• Sciences de Gestion",
+        "• Droit des Affaires",
+        "• E-Business & Marketing",
+        "• Finance, Banque & Assurance",
+        "• Transport & Logistique"
+      ]
+    },
+    {
+      "id": 2422,
+      "question": "Bac+2 (Business)",
+      "keywords": [],
+      "answer": [
+        "ICON_GRAD **Licence Professionnelle (Admission parallèle)**",
+        "",
+        "Accessible en **1 an** pour les étudiants titulaires d'un **Bac+2**.",
+        "",
+        "**Spécialisations proposées :**",
+        "• Sciences de Gestion",
+        "• Droit des Affaires",
+        "• E-Business & Marketing",
+        "• Finance, Banque & Assurance",
+        "• Transport & Logistique",
+        "",
+        "Les étudiants peuvent suivre cette formation **en cours du jour** ou **en cours du soir / week-end**, selon leur disponibilité.",
+        "",
+        "**Quel que soit le rythme choisi, le diplôme obtenu est le même : il est reconnu et accrédité par l'État. Aucune mention sur le diplôme ne distingue un étudiant en cours du jour d'un étudiant en cours du soir ou en week-end.**",
+        "",
+        "---",
+        "",
+        "### Masters (Bac+5)",
+        "",
+        "Les programmes de Master sont accessibles :",
+        "",
+        "• **En 3 ans** pour les titulaires d'un **Bac+2** et permettent de choisir l'une des spécialisations suivantes :",
+        "",
+        "ICON_FINANCE **Finance**",
+        "• Comptabilité, Contrôle et Audit (CCA) *(double diplomation avec l'Université Le Mans - France)*",
+        "• Ingénierie Financière",
+        "",
+        "ICON_LAW **Droit**",
+        "• Droit et Finance d'Entreprise *(double diplomation avec l'Université Jean Moulin Lyon 3 - France)*",
+        "",
+        "ICON_CHART **Marketing**",
+        "• Marketing Digital et Stratégies Numériques",
+        "",
+        "Les Masters sont également proposés **en cours du jour** ou **en cours du soir / week-end**, afin de s'adapter aux étudiants et aux professionnels.",
+        "",
+        "**Le diplôme délivré est identique dans les deux parcours : il est reconnu et accrédité par l'État, sans aucune distinction entre les étudiants du jour et ceux du soir/week-end.**"
+      ]
+    },
+    {
+      "id": 2423,
+      "question": "Bac+3 (Business)",
+      "keywords": [],
+      "answer": [
+        "### ICON_GRAD Masters (Bac+5)",
+        "",
+        "Les programmes de Master sont accessibles :",
+        "**En 2 ans** pour les titulaires d'une **Licence (Bac+3)** ou d'un diplôme équivalent, après étude du dossier.",
+        "",
+        "Les étudiants peuvent choisir de suivre leur Master **en cours du jour** ou **en cours du soir / week-end**, tout en obtenant **le même diplôme reconnu et accrédité par l'État**, sans aucune distinction entre les deux parcours.",
+        "",
+        "**Spécialisations :**",
+        "",
+        "ICON_FINANCE **Finance**",
+        "• Comptabilité, Contrôle et Audit (CCA) *(double diplomation avec l'Université Le Mans - France)*",
+        "• Ingénierie Financière",
+        "",
+        "ICON_LAW **Droit**",
+        "• Droit et Finance d'Entreprise *(double diplomation avec l'Université Jean Moulin Lyon 3 - France)*",
+        "",
+        "ICON_CHART **Marketing**",
+        "• Marketing Digital et Stratégies Numériques",
+        "",
+        "*À noter : Les doubles diplômes sont réservés aux étudiants inscrits en cours du jour.*"
+      ]
+    },
+    {
+      "id": 2424,
+      "question": "Bac+4 (Business)",
+      "keywords": [],
+      "answer": [
+        "### ICON_GRAD Admission avec un Bac+4",
+        "",
+        "Oui, vous pouvez intégrer directement la **5ᵉ année** de l'ESTEM, sous réserve que votre diplôme soit **reconnu et accrédité par l'État** et après étude de votre dossier.",
+        "",
+        "Vous pouvez également intégrer le **programme Master (Bac+5)**.",
+        "",
+        "### ICON_GRAD Masters (Bac+5)",
+        "",
+        "Les programmes de Master sont accessibles :",
+        "",
+        "• **En 2 ans** pour les titulaires d'une **Licence (Bac+3)** ou d'un diplôme équivalent, après étude du dossier.",
+        "",
+        "Les étudiants peuvent choisir de suivre leur Master **en cours du jour** ou **en cours du soir / week-end**, tout en obtenant **le même diplôme reconnu et accrédité par l'État**. Il n'existe **aucune différence** entre les deux parcours et **aucune mention sur le diplôme** n'indique le rythme de formation suivi.",
+        "",
+        "**Spécialisations :**",
+        "",
+        "ICON_FINANCE **Finance**",
+        "• Comptabilité, Contrôle et Audit (CCA) *(double diplomation avec l'Université Le Mans – France)*",
+        "• Ingénierie Financière",
+        "",
+        "ICON_LAW **Droit**",
+        "• Droit et Finance d'Entreprise *(double diplomation avec l'Université Jean Moulin Lyon 3 – France)*",
+        "",
+        "ICON_CHART **Marketing**",
+        "• Marketing Digital et Stratégies Numériques",
+        "",
+        "*À noter : Les doubles diplômes sont réservés aux étudiants inscrits en cours du jour.*"
+      ]
+    },
+    {
+      "id": 2411,
+      "question": "Bachelier (Ingénierie)",
+      "keywords": [],
+      "answer": [
+        "ICON_LAPTOP **École d'Ingénieurs ESTEM**",
+        "",
+        "L'École d'Ingénieurs de l'ESTEM propose des formations **reconnues et accréditées par l'État**, conçues pour former des ingénieurs hautement qualifiés dans les domaines des technologies, de l'industrie et du génie civil.",
+        "",
+        "### ICON_GRAD Cycle Ingénieur (Bac+5)",
+        "",
+        "Accessible après le baccalauréat, ce programme se déroule sur **5 ans** et permet de choisir l'une des filières suivantes :",
+        "",
+        "### ICON_LAPTOP Génie Informatique",
+        "",
+        "**Systèmes, Réseaux, Sécurité & Cloud Infrastructure**",
+        "*(en double diplomation avec l'Université Savoie Mont Blanc - France)*",
+        "• Cybersécurité",
+        "• Systèmes, Réseaux & Sécurité",
+        "• Virtualisation & Cloud Infrastructure",
+        "",
+        "**Sciences de la Donnée & Développement Informatique**",
+        "• Data Science & Intelligence Artificielle",
+        "• Génie Logiciel & Développement Informatique",
+        "",
+        "### ICON_BUILDING Génie Civil",
+        "",
+        "• Bâtiment, Ponts et Chaussées *(en double diplomation avec l'ISA BTP et le CHEC - France).*",
+        "",
+        "### ICON_INDUSTRY Génie Industriel",
+        "",
+        "---",
+        "",
+        "### ICON_GRAD Licence (Bac+3)",
+        "",
+        "Les Licences sont accessibles après le baccalauréat.",
+        "",
+        "### ICON_LAPTOP Génie Informatique",
+        "• Génie des Systèmes et Réseaux Informatiques",
+        "• Génie Logiciel",
+        "",
+        "### ICON_BUILDING Génie Civil",
+        "• Génie Civil et Ingénierie de Construction",
+        "",
+        "### ICON_INDUSTRY Génie Industriel",
+        "• Génie Industriel",
+        "",
+        "*À noter : Les programmes en double diplomation sont réservés aux étudiants inscrits en cours du jour pendant toute la durée de leur formation.*"
+      ]
+    },
+    {
+      "id": 2412,
+      "question": "Bac+2 (Ingénierie)",
+      "keywords": [],
+      "answer": [
+        "ICON_LAPTOP **École d'Ingénieurs ESTEM**",
+        "",
+        "L'École d'Ingénieurs de l'ESTEM propose des formations **reconnues et accréditées par l'État**, conçues pour former des ingénieurs hautement qualifiés dans les domaines des technologies, de l'industrie et du génie civil.",
+        "",
+        "### ICON_GRAD Cycle Ingénieur (Bac+5)",
+        "",
+        "Accessible **en 3 ans** pour les titulaires d'un **Bac+2**, ce programme permet de choisir l'une des spécialisations suivantes :",
+        "",
+        "### ICON_LAPTOP Génie Informatique",
+        "",
+        "**Systèmes, Réseaux, Sécurité & Cloud Infrastructure**",
+        "*(en double diplomation avec l'Université Savoie Mont Blanc – France)*",
+        "• Cybersécurité",
+        "• Systèmes, Réseaux & Sécurité",
+        "• Virtualisation & Cloud Infrastructure",
+        "",
+        "**Sciences de la Donnée & Développement Informatique**",
+        "• Data Science & Intelligence Artificielle",
+        "• Génie Logiciel & Développement Informatique",
+        "",
+        "### ICON_BUILDING Génie Civil",
+        "",
+        "• Bâtiment, Ponts et Chaussées *(en double diplomation avec l'ISA BTP et le CHEC – France).*",
+        "",
+        "### ICON_INDUSTRY Génie Industriel",
+        "",
+        "Les étudiants peuvent suivre le Cycle Ingénieur **en cours du jour** ou **en cours du soir / week-end**, selon leur disponibilité.",
+        "",
+        "**Quel que soit le rythme choisi, le diplôme obtenu est identique : il est reconnu et accrédité par l'État. Aucune mention sur le diplôme ne distingue un étudiant en cours du jour d'un étudiant en cours du soir ou en week-end.**",
+        "",
+        "*À noter : Les programmes en double diplomation sont réservés aux étudiants inscrits en cours du jour pendant toute la durée de leur formation.*",
+        "",
+        "---",
+        "",
+        "### ICON_GRAD Licence (Bac+3)",
+        "",
+        "Accessible **en 1 an** pour les étudiants titulaires d'un **Bac+2**.",
+        "",
+        "### ICON_LAPTOP Génie Informatique",
+        "• Génie des Systèmes et Réseaux Informatiques",
+        "• Génie Logiciel",
+        "",
+        "### ICON_BUILDING Génie Civil",
+        "• Génie Civil et Ingénierie de Construction",
+        "",
+        "### ICON_INDUSTRY Génie Industriel",
+        "• Génie Industriel",
+        "",
+        "Les étudiants peuvent suivre la Licence **en cours du jour** ou **en cours du soir / week-end**, selon leur disponibilité.",
+        "",
+        "**Quel que soit le rythme choisi, le diplôme obtenu est identique : il est reconnu et accrédité par l'État. Aucune mention sur le diplôme ne distingue un étudiant en cours du jour d'un étudiant en cours du soir ou en week-end.**"
+      ]
+    },
+    {
+      "id": 2413,
+      "question": "Bac+3 (Ingénierie)",
+      "keywords": [],
+      "answer": [
+        "ICON_LAPTOP **École d'Ingénieurs ESTEM**",
+        "",
+        "L'École d'Ingénieurs de l'ESTEM propose des formations **reconnues et accréditées par l'État**, conçues pour former des ingénieurs hautement qualifiés dans les domaines des technologies, de l'industrie et du génie civil.",
+        "",
+        "### ICON_GRAD Cycle Ingénieur (Bac+5)",
+        "",
+        "Accessible **en 2 ans** pour les titulaires d'un **Bac+3** ou d'un diplôme équivalent, après étude du dossier.",
+        "",
+        "Les étudiants peuvent choisir l'une des spécialisations suivantes :",
+        "",
+        "### ICON_LAPTOP Génie Informatique",
+        "",
+        "**Systèmes, Réseaux, Sécurité & Cloud Infrastructure**",
+        "*(en double diplomation avec l'Université Savoie Mont Blanc – France)*",
+        "• Cybersécurité",
+        "• Systèmes, Réseaux & Sécurité",
+        "• Virtualisation & Cloud Infrastructure",
+        "",
+        "**Sciences de la Donnée & Développement Informatique**",
+        "• Data Science & Intelligence Artificielle",
+        "• Génie Logiciel & Développement Informatique",
+        "",
+        "### ICON_BUILDING Génie Civil",
+        "",
+        "• Bâtiment, Ponts et Chaussées *(en double diplomation avec l'ISA BTP et le CHEC – France).*",
+        "",
+        "### ICON_INDUSTRY Génie Industriel",
+        "",
+        "Les étudiants peuvent suivre le Cycle Ingénieur **en cours du jour** ou **en cours du soir / week-end**, selon leur disponibilité.",
+        "",
+        "**Quel que soit le rythme choisi, le diplôme obtenu est identique : il est reconnu et accrédité par l'État. Aucune mention sur le diplôme ne distingue un étudiant en cours du jour d'un étudiant en cours du soir ou en week-end.**",
+        "",
+        "*À noter : Les programmes en double diplomation sont réservés aux étudiants inscrits en cours du jour pendant toute la durée de leur formation.*"
+      ]
+    },
+    {
+      "id": 2414,
+      "question": "Bac+4 (Ingénierie)",
+      "keywords": [],
+      "answer": [
+        "ICON_LAPTOP **École d'Ingénieurs ESTEM**",
+        "",
+        "L'École d'Ingénieurs de l'ESTEM propose des formations **reconnues et accréditées par l'État**, conçues pour former des ingénieurs hautement qualifiés dans les domaines des technologies, de l'industrie et du génie civil.",
+        "",
+        "### ICON_GRAD Cycle Ingénieur (Bac+5)",
+        "",
+        "Les titulaires d'un **Bac+4** ou d'un diplôme équivalent peuvent intégrer directement la **5ᵉ année du Cycle Ingénieur**, **à condition que leurs diplômes soient reconnus et accrédités par l'État**, après étude et validation de leur dossier.",
+        "",
+        "Les étudiants peuvent choisir l'une des spécialisations suivantes :",
+        "",
+        "### ICON_LAPTOP Génie Informatique",
+        "",
+        "**Systèmes, Réseaux, Sécurité & Cloud Infrastructure**",
+        "*(en double diplomation avec l'Université Savoie Mont Blanc – France)*",
+        "• Cybersécurité",
+        "• Systèmes, Réseaux & Sécurité",
+        "• Virtualisation & Cloud Infrastructure",
+        "",
+        "**Sciences de la Donnée & Développement Informatique**",
+        "• Data Science & Intelligence Artificielle",
+        "• Génie Logiciel & Développement Informatique",
+        "",
+        "### ICON_BUILDING Génie Civil",
+        "",
+        "• Bâtiment, Ponts et Chaussées *(en double diplomation avec l'ISA BTP et le CHEC – France).*",
+        "",
+        "### ICON_INDUSTRY Génie Industriel",
+        "",
+        "Les étudiants peuvent suivre le Cycle Ingénieur **en cours du jour** ou **en cours du soir / week-end**, selon leur disponibilité.",
+        "",
+        "**Quel que soit le rythme choisi, le diplôme obtenu est identique : il est reconnu et accrédité par l'État. Aucune mention sur le diplôme ne distingue un étudiant en cours du jour d'un étudiant en cours du soir ou en week-end.**",
+        "",
+        "*À noter : Les programmes en double diplomation sont réservés aux étudiants inscrits en cours du jour pendant toute la durée de leur formation.*"
+      ]
+    },
+    {
+      "question": "Quelles sont les modalités de formation ?",
+      "keywords": [
+        "modalités",
+        "rythme",
+        "soir",
+        "jour",
+        "week-end",
+        "cours"
+      ],
+      "answer": [
+        "L'ESTEM propose plusieurs rythmes de formation :",
+        "",
+        "• **Cours du jour** : du lundi au vendredi.",
+        "• **Cours du soir** : du lundi au vendredi, de **19h00 à 21h00**.",
+        "• **Cours du week-end** : le samedi après-midi et le dimanche toute la journée.",
+        "",
+        "Les étudiants peuvent choisir le **cours du jour** ou le **cours du soir / week-end**, selon leur disponibilité.",
+        "",
+        "**Quel que soit le rythme choisi, le diplôme obtenu est exactement le même : il est reconnu et accrédité par l'État. Aucune mention sur le diplôme ne distingue un étudiant en cours du jour d'un étudiant en cours du soir ou en week-end.**",
+        "",
+        "**Pour les étudiants bacheliers**, les deux premières années se déroulent obligatoirement **en cours du jour**, avec une présence obligatoire. À partir de la **3ᵉ année**, ils peuvent choisir de poursuivre leur formation en **cours du jour**, **cours du soir** ou **cours du week-end**.",
+        "",
+        "*À noter : Les programmes en double diplomation sont réservés aux étudiants inscrits en cours du jour pendant toute la durée de leur formation.*"
+      ],
+      "id": 2425
+    }
+  ]
+}

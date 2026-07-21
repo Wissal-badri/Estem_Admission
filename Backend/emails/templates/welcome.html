@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bienvenue sur ESTEM</title>
+  <style>
+    body { margin:0; padding:0; background:#f4f4f4; font-family: 'Segoe UI', Arial, sans-serif; }
+    .wrapper { max-width:600px; margin:40px auto; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,0.08); }
+    .header { background:linear-gradient(135deg,#F05A1E,#D94A10); padding:40px 32px; text-align:center; }
+    .header h1 { color:#fff; margin:0; font-size:28px; font-weight:700; letter-spacing:1px; }
+    .header p { color:rgba(255,255,255,0.85); margin:8px 0 0; font-size:14px; }
+    .body { padding:40px 32px; }
+    .body h2 { color:#1a1a2e; font-size:22px; margin:0 0 16px; }
+    .body p { color:#555; line-height:1.7; font-size:15px; margin:0 0 16px; }
+    .btn { display:inline-block; background:linear-gradient(135deg,#F05A1E,#D94A10); color:#fff; text-decoration:none; padding:14px 32px; border-radius:8px; font-size:15px; font-weight:600; margin:16px 0; }
+    .footer { background:#f9f9f9; padding:24px 32px; text-align:center; color:#999; font-size:13px; border-top:1px solid #eee; }
+    .badge { display:inline-block; background:#FFF0EA; color:#F05A1E; padding:4px 12px; border-radius:20px; font-size:12px; font-weight:600; margin-bottom:20px; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <h1>ESTEM</h1>
+      <p>École Supérieure de Technologie et de Management</p>
+    </div>
+    <div class="body">
+      <span class="badge">✦ Bienvenue dans notre communauté</span>
+      <h2>Bonjour {{firstName}} ! 👋</h2>
+      <p>Nous sommes ravis de vous accueillir sur la plateforme d'admission intelligente d'<strong>ESTEM</strong>.</p>
+      <p>Votre compte a été créé avec succès. Vous pouvez maintenant explorer nos programmes, discuter avec notre assistant IA, et soumettre votre dossier de candidature en ligne.</p>
+      <a href="{{loginUrl}}" class="btn">Accéder à mon espace →</a>
+      <p style="color:#aaa;font-size:13px;">Si vous n'êtes pas à l'origine de cette inscription, ignorez cet email.</p>
+    </div>
+    <div class="footer">
+      <p>© {{year}} ESTEM — Tous droits réservés</p>
+      <p>📧 admission@estem.ma | 📞 +212 522-260260</p>
+    </div>
+  </div>
+</body>
+</html>

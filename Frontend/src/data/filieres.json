@@ -1,0 +1,276 @@
+{
+  "business_school": {
+    "nom": "Business School",
+    "description": "3 Parcours d'une Excellence Pédagogique avec Passerelle au choix : Programme Grande École - Licences - Masters",
+    "conditions_admission": "Admission pour tous types de baccalauréats",
+    "taux_insertion_professionnelle": "80% de nos diplômés trouvent leur premier emploi en moins de 2 mois",
+    "partenaires_double_diplomation_echange": [
+      {
+        "institution": "Le Mans Université",
+        "pays": "France"
+      },
+      {
+        "institution": "Université Lyon III Jean Moulin",
+        "pays": "France"
+      },
+      {
+        "institution": "Rennes School of Business",
+        "pays": "France",
+        "accreditations": ["AACSB", "AMBA", "EQUIS"]
+      },
+      {
+        "institution": "St. Francis Xavier University",
+        "pays": "Canada"
+      }
+    ],
+    "responsables_pedagogiques": [
+      {
+        "nom": "NEKHILI Mehdi",
+        "titre": "Professeur des Universités Le Mans Université",
+        "role": "Responsable double diplomation CCA (Comptabilité, Contrôle & Audit) avec l'ESTEM"
+      },
+      {
+        "nom": "Franck Marmoz",
+        "titre": "Professeur des universités Faculté Jean Moulin Lyon 3",
+        "role": "Responsable double diplomation du Master Droit et Finance de l'Entreprise"
+      }
+    ],
+    "filières_licences_reconnues_etat": [
+      "Sciences de Gestion",
+      "Droit des Affaires",
+      "E-Business & Marketing",
+      "Finance, Banque et Assurance",
+      "Transport & Logistique"
+    ],
+    "programme_grande_ecole": {
+      "duree_totale": "5 ans (Bac+5)",
+      "cycle": [
+        {
+          "annee": "1ère année",
+          "titre": "Année préparatoire en sciences de gestion",
+          "valeurs_competences": [
+            "Teamwork and collaboration",
+            "Prise de parole en public"
+          ]
+        },
+        {
+          "annee": "2ème année",
+          "titre": "Acquisition des fondamentaux en sciences de gestion",
+          "valeurs_competences": [
+            "Team building",
+            "The art of quality presentation"
+          ]
+        },
+        {
+          "annee": "3ème année",
+          "titre": "Approfondissement des sciences du management",
+          "valeurs_competences": [
+            "Team building",
+            "Projet social"
+          ],
+          "option_bachelor": {
+            "institution_partenaire": "Rennes School of Business",
+            "programme": "Bachelor à Rennes SB",
+            "options_specialisation": [
+              "Global Management",
+              "Finance",
+              "Supply Chain",
+              "Marketing"
+            ],
+            "statut": "Double diplomation ou Échange",
+            "classement": "Bachelor in Management - Le Parisien Ranking 2023"
+          }
+        },
+        {
+          "annee": "4ème & 5ème années",
+          "titre": "Master I & II Spécialisation",
+          "duree_stage_pfe": "16 semaines",
+          "valeurs_competences": [
+            "Leadership and influence"
+          ],
+          "specialisations": [
+            {
+              "domaine": "FINANCE",
+              "filières": [
+                {
+                  "nom": "Comptabilité, Contrôle & Audit (CCA)",
+                  "details": "En Double diplomation avec Le Mans Université"
+                },
+                {
+                  "nom": "Ingénierie Financière"
+                }
+              ]
+            },
+            {
+              "domaine": "DROIT",
+              "filières": [
+                {
+                  "nom": "Droit et Finance de l'Entreprise",
+                  "details": "En Double diplomation avec Université Lyon III Jean Moulin"
+                }
+              ]
+            },
+            {
+              "domaine": "MARKETING",
+              "filières": [
+                {
+                  "nom": "Marketing Digital & Stratégies Numériques"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ecole_ingenieurs": {
+    "nom": "École d'Ingénieurs",
+    "description": "2 Parcours d'une Excellence Pédagogique avec Passerelle au choix : Licences - Ingénieurs",
+    "conditions_admission": "Admission pour tous types de baccalauréats scientifiques ou techniques",
+    "taux_insertion_professionnelle": "80% de nos diplômés trouvent leur premier emploi en moins de 2 mois",
+    "partenaires_double_diplomation_echange": [
+      {
+        "institution": "Université Savoie Mont Blanc",
+        "pays": "France"
+      },
+      {
+        "institution": "ISA BTP (École d'ingénieurs)",
+        "pays": "France"
+      },
+      {
+        "institution": "estp (École Spéciale des Travaux Publics)",
+        "pays": "France"
+      },
+      {
+        "institution": "CHEC (Centre des Hautes Études de la Construction)",
+        "pays": "France"
+      }
+    ],
+    "responsables_pedagogiques": [
+      {
+        "nom": "BAUZAC Stéphane",
+        "titre": "Responsable Master TRI (Télécommunications et Réseaux Informatiques) en double diplomation Université de Savoie-Mont Blanc & ESTEM",
+        "role": "Responsable Master TRI"
+      },
+      {
+        "nom": "OLIVIER Maurel",
+        "titre": "Directeur des Relations Internationales et enseignant chercheur à l'ISABTP-Université de Pau et des Pays de l'Adour-France",
+        "role": "Partenaire de l'ESTEM en Génie Civil"
+      }
+    ],
+    "filières_licences_reconnues_etat": [
+      {
+        "domaine": "Génie Informatique",
+        "options": [
+          "Génie des Systèmes & Réseaux Informatique",
+          "Génie Logiciel",
+          "Mathématiques Informatiques"
+        ]
+      },
+      {
+        "domaine": "Génie Civil",
+        "options": [
+          "Génie Civil & Ingénierie de Construction"
+        ]
+      },
+      {
+        "domaine": "Génie Industriel",
+        "options": [
+          "Génie Industriel"
+        ]
+      }
+    ],
+    "programme_ingenieur_etat": {
+      "structure": "2 ans Prépa Intégrée + 3 ans Spécialité",
+      "cycle_preparatoire": [
+        {
+          "annee": "1ère année",
+          "titre": "Prépa Intégrée",
+          "valeurs_competences": [
+            "Teamwork and collaboration",
+            "Prise de parole en public"
+          ]
+        },
+        {
+          "annee": "2ème année",
+          "titre": "Prépa Intégrée",
+          "valeurs_competences": [
+            "The art of quality presentation",
+            "Team building"
+          ]
+        }
+      ],
+      "cycle_ingenieur": {
+        "1ere_annee": {
+          "titre": "Cycle d'Ingénieur - 1ère année",
+          "filieres": [
+            "Cycle d'Ingénieur Informatique",
+            "Cycle d'Ingénieur Génie Industriel",
+            "Cycle d'Ingénieur Travaux Publics"
+          ],
+          "activites_competences": [
+            "Mini projet au laboratoire ou en entreprise",
+            "Emotional intelligence"
+          ]
+        },
+        "2eme_3eme_annees": {
+          "titre": "Cycle d'Ingénieur - 2ème & 3ème années (Spécialisation)",
+          "duree_stage_pfe": "16 semaines",
+          "specialisations": [
+            {
+              "domaine": "GÉNIE INFORMATIQUE",
+              "filières": [
+                {
+                  "nom": "Systèmes, Réseaux, Sécurité & Cloud Infrastructure",
+                  "double_diplomation": "Université Savoie Mont Blanc",
+                  "options": [
+                    "Option 1 : Cybersécurité",
+                    "Option 2 : Systèmes, Réseaux & Sécurité",
+                    "Option 3 : Virtualisation & Cloud Infrastructure"
+                  ]
+                },
+                {
+                  "nom": "Sciences de Données & Développement Informatique",
+                  "options": [
+                    "Option 1 : Data Sciences & Intelligence Artificielle",
+                    "Option 2 : Génie Logiciel & Développement Informatique"
+                  ]
+                }
+              ]
+            },
+            {
+              "domaine": "GÉNIE CIVIL",
+              "accreditation": "CAMES",
+              "filières": [
+                {
+                  "nom": "Bâtiments, Ponts & Chaussées",
+                  "partenariats_options": [
+                    "Double Diplomation ISA BTP",
+                    "Échanges d'étudiants : Ingénieur et Master (estp)",
+                    "Master spécialisé CHEC à Paris"
+                  ]
+                }
+              ]
+            },
+            {
+              "domaine": "GÉNIE INDUSTRIEL",
+              "filières": [
+                {
+                  "nom": "Génie Industriel"
+                }
+              ]
+            },
+            {
+              "domaine": "GÉNIE FINANCIER",
+              "filières": [
+                {
+                  "nom": "Finance et Data Science"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}
