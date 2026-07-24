@@ -247,24 +247,24 @@ export const ApplicationPage = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
                 <div 
                   onClick={() => setValue('admissionType', 'bachelier')}
-                  className={`cursor-pointer rounded-2xl p-6 border-2 transition-all duration-300 ${admissionType === 'bachelier' ? 'border-primary-500 bg-primary-50 shadow-lg shadow-primary-500/20' : 'border-charcoal-100 bg-white hover:border-primary-300 hover:shadow-md'}`}
+                  className={`cursor-pointer rounded-2xl p-6 border-2 transition-all duration-300 ${admissionType === 'bachelier' ? 'border-primary-500 bg-primary-50 dark:bg-primary-950/40 shadow-lg shadow-primary-500/20' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-primary-300 dark:hover:border-primary-700 hover:shadow-md'}`}
                 >
-                  <div className={`w-14 h-14 rounded-full flex items-center justify-center mb-4 ${admissionType === 'bachelier' ? 'bg-primary-500 text-white' : 'bg-charcoal-100 text-charcoal-500'}`}>
+                  <div className={`w-14 h-14 rounded-full flex items-center justify-center mb-4 ${admissionType === 'bachelier' ? 'bg-primary-500 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'}`}>
                     <GraduationCap size={28} />
                   </div>
-                  <h3 className="text-xl font-bold text-charcoal-900 mb-2">Je suis Bachelier</h3>
-                  <p className="text-charcoal-500 text-sm">Je suis en Terminale ou je viens d'obtenir mon baccalauréat pour une inscription en 1ère année.</p>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2">Je suis Bachelier</h3>
+                  <p className="text-slate-500 dark:text-slate-400 text-sm">Je suis en Terminale ou je viens d'obtenir mon baccalauréat pour une inscription en 1ère année.</p>
                 </div>
 
                 <div 
                   onClick={() => setValue('admissionType', 'parallele')}
-                  className={`cursor-pointer rounded-2xl p-6 border-2 transition-all duration-300 ${admissionType === 'parallele' ? 'border-primary-500 bg-primary-50 shadow-lg shadow-primary-500/20' : 'border-charcoal-100 bg-white hover:border-primary-300 hover:shadow-md'}`}
+                  className={`cursor-pointer rounded-2xl p-6 border-2 transition-all duration-300 ${admissionType === 'parallele' ? 'border-primary-500 bg-primary-50 dark:bg-primary-950/40 shadow-lg shadow-primary-500/20' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-primary-300 dark:hover:border-primary-700 hover:shadow-md'}`}
                 >
-                  <div className={`w-14 h-14 rounded-full flex items-center justify-center mb-4 ${admissionType === 'parallele' ? 'bg-primary-500 text-white' : 'bg-charcoal-100 text-charcoal-500'}`}>
+                  <div className={`w-14 h-14 rounded-full flex items-center justify-center mb-4 ${admissionType === 'parallele' ? 'bg-primary-500 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400'}`}>
                     <FileText size={28} />
                   </div>
-                  <h3 className="text-xl font-bold text-charcoal-900 mb-2">Admission Parallèle</h3>
-                  <p className="text-charcoal-500 text-sm">J'ai déjà un diplôme (Bac+2, Licence...) et je souhaite intégrer une année supérieure.</p>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2">Admission Parallèle</h3>
+                  <p className="text-slate-500 dark:text-slate-400 text-sm">J'ai déjà un diplôme (Bac+2, Licence...) et je souhaite intégrer une année supérieure.</p>
                 </div>
               </div>
 
@@ -273,12 +273,12 @@ export const ApplicationPage = () => {
                 <div className="space-y-8 animate-slide-up">
               
               {/* Informations Personnelles */}
-              <div className="card !p-8 shadow-lg shadow-charcoal-900/5">
-                <div className="flex items-center gap-3 mb-6 pb-4 border-b border-charcoal-50">
-                  <div className="p-2.5 rounded-xl bg-primary-50 text-primary-600">
+              <div className="card !p-8 shadow-lg dark:bg-slate-900 dark:border-slate-800">
+                <div className="flex items-center gap-3 mb-6 pb-4 border-b border-slate-100 dark:border-slate-800">
+                  <div className="p-2.5 rounded-xl bg-primary-50 dark:bg-primary-950/60 text-primary-600 dark:text-primary-400 border border-primary-100 dark:border-primary-900/40">
                     <User size={20} />
                   </div>
-                  <h2 className="text-xl font-bold text-charcoal-900 font-display">Informations Personnelles</h2>
+                  <h2 className="text-xl font-bold text-slate-900 dark:text-slate-100 font-display">Informations Personnelles</h2>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

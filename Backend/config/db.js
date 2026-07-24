@@ -23,16 +23,39 @@ const seedAdmin = async () => {
         firstName: 'Admin',
         lastName: 'ESTEM',
         email: adminEmail,
-        password: '12345678',
+        password: 'password123',
         role: 'admin',
         phone: '+212600000000',
         isActive: true,
         isEmailVerified: true
       });
-      logger.info('👤 Default admin user seeded (admin@estem.ma / 12345678)');
+      logger.info('👤 Default admin user seeded (admin@estem.ma / password123)');
     }
   } catch (error) {
     logger.error(`❌ Admin seeding failed: ${error.message}`);
+  }
+};
+
+const seedCommercial = async () => {
+  try {
+    const User = require('../models/User');
+    const commercialEmail = 'commercial@estem.ma';
+    const commercialExists = await User.findOne({ email: commercialEmail });
+    if (!commercialExists) {
+      await User.create({
+        firstName: 'Salma',
+        lastName: 'Commerciale',
+        email: commercialEmail,
+        password: 'password123',
+        role: 'commercial',
+        phone: '+212611223344',
+        isActive: true,
+        isEmailVerified: true
+      });
+      logger.info('💼 Default commercial user seeded (commercial@estem.ma / password123)');
+    }
+  } catch (error) {
+    logger.error(`❌ Commercial seeding failed: ${error.message}`);
   }
 };
 
@@ -126,6 +149,7 @@ const connectDB = async () => {
       });
       logger.info(`✅ MongoDB Connected: ${conn.connection.host} (DB: ${conn.connection.name})`);
       await seedAdmin();
+      await seedCommercial();
       await seedMockData();
       return;
     } catch (localError) {
@@ -140,6 +164,7 @@ const connectDB = async () => {
       });
       logger.info(`✅ In-Memory MongoDB Connected: ${memoryUri}`);
       await seedAdmin();
+      await seedCommercial();
       await seedMockData();
     }
   } catch (error) {

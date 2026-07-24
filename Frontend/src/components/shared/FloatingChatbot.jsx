@@ -331,17 +331,10 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={variant === 'embedded' ? { opacity: 1, y: 0, scale: 1 } : { opacity: 0, y: 24, scale: 0.97 }}
             transition={variant === 'embedded' ? { duration: 0 } : { type: 'spring', damping: 28, stiffness: 320 }}
-            className={variant === 'embedded' ? 'flex h-full min-h-0 w-full flex-col overflow-hidden rounded-[24px] border border-orange-100 bg-white shadow-[0_18px_50px_rgba(240,90,30,0.12)]' : 'fixed bottom-[96px] right-6 z-50 w-[450px] sm:w-[480px] flex flex-col overflow-hidden'}
-            style={variant === 'embedded' ? {} : {
-              height: '690px',
-              background: '#ffffff',
-              borderRadius: '20px',
-              boxShadow: '0 20px 60px rgba(26,26,46,0.16), 0 4px 16px rgba(240,90,30,0.1)',
-              border: '1px solid rgba(240,90,30,0.12)',
-            }}
+            className={variant === 'embedded' ? 'flex h-full min-h-0 w-full flex-col overflow-hidden rounded-[24px] border border-orange-100 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-[0_18px_50px_rgba(240,90,30,0.12)]' : 'fixed bottom-[96px] right-6 z-50 w-[450px] sm:w-[480px] h-[690px] flex flex-col overflow-hidden rounded-[20px] bg-white dark:bg-slate-900 border border-orange-100 dark:border-slate-800 shadow-2xl'}
           >
             {/* ── Header ── */}
-            <div className="relative overflow-hidden shadow-md flex-shrink-0" style={{ background: 'linear-gradient(135deg, #FF6B35 0%, #E84A0E 100%)' }}>
+            <div className="relative overflow-hidden shadow-md flex-shrink-0 bg-gradient-to-r from-orange-500 to-orange-600">
               {/* Shine effect overlay */}
               <div className="absolute -inset-x-20 top-0 h-10 bg-gradient-to-b from-white/20 to-transparent rotate-12 transform -translate-y-6 pointer-events-none" />
               <div className={variant === 'embedded' ? 'flex items-center justify-between px-4 py-4 sm:px-5 relative z-10' : 'px-4 py-4 flex items-center justify-between flex-shrink-0 relative z-10'}>
@@ -380,26 +373,25 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
             </div>
 
             {/* ── Status panel ── */}
-            <div className="relative flex-shrink-0 overflow-hidden px-4 py-3 sm:px-5"
-              style={{ minHeight: variant === 'embedded' ? '110px' : '125px', background: 'linear-gradient(180deg, #fffcfb 0%, #ffffff 100%)' }}>
-              <div className="absolute top-2 left-6 w-20 h-20 rounded-full" style={{ background: 'radial-gradient(circle, rgba(255,107,53,0.06), transparent)', filter: 'blur(10px)' }} />
+            <div className="relative flex-shrink-0 overflow-hidden px-4 py-3 sm:px-5 bg-gradient-to-b from-orange-50/40 to-white dark:from-slate-900 dark:to-slate-900 border-b border-slate-100 dark:border-slate-800"
+              style={{ minHeight: variant === 'embedded' ? '110px' : '125px' }}>
+              <div className="absolute top-2 left-6 w-20 h-20 rounded-full bg-orange-500/5 blur-xl" />
               
-              <div className="relative flex h-full flex-col justify-center rounded-2xl border border-orange-100/50 bg-white/70 px-4 py-2.5 shadow-sm">
-                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-orange-500">
+              <div className="relative flex h-full flex-col justify-center rounded-2xl border border-orange-100/50 dark:border-slate-700/50 bg-white/70 dark:bg-slate-800/70 px-4 py-2.5 shadow-sm">
+                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-orange-500 dark:text-orange-400">
                   Assistant virtuel
                 </p>
-                <p className="mt-0.5 text-[14px] font-bold text-slate-800 flex items-center gap-1.5">
+                <p className="mt-0.5 text-[14px] font-bold text-slate-800 dark:text-slate-100 flex items-center gap-1.5">
                   {STATE_LABELS[characterState]}
                 </p>
-                <p className="mt-0.5 text-[12px] text-slate-600 font-medium leading-relaxed">
+                <p className="mt-0.5 text-[12px] text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                   Posez une question et recevez une réponse claire et rapide.
                 </p>
               </div>
             </div>
 
             {/* ── Messages ── */}
-            <div ref={messagesContainerRef} className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden bg-[linear-gradient(180deg,#fdfdfd_0%,#f8fafc_100%)] px-4 py-3.5 space-y-3.5 sm:px-5"
-              style={{ background: variant === 'embedded' ? '' : '#f9fafb' }}>
+            <div ref={messagesContainerRef} className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden bg-slate-50 dark:bg-slate-950 px-4 py-3.5 space-y-3.5 sm:px-5">
               <AnimatePresence initial={false}>
                 {messages.map((msg) => (
                   <motion.div
@@ -414,8 +406,8 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
                       msg.role === 'user'
                         ? 'text-white rounded-tr-3xl rounded-l-3xl rounded-br-sm font-medium hover:-translate-y-0.5'
                         : msg.isError
-                          ? 'bg-red-50 text-red-700 border border-red-200 rounded-tl-3xl rounded-r-3xl rounded-bl-sm'
-                          : 'bg-slate-50/80 text-slate-800 border border-slate-100 rounded-tl-3xl rounded-r-3xl rounded-bl-sm hover:-translate-y-0.5'
+                          ? 'bg-red-50 dark:bg-red-950/50 text-red-700 dark:text-red-300 border border-red-200 dark:border-red-800 rounded-tl-3xl rounded-r-3xl rounded-bl-sm'
+                          : 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 border border-slate-200/80 dark:border-slate-700 rounded-tl-3xl rounded-r-3xl rounded-bl-sm hover:-translate-y-0.5'
                     }`}
                     style={msg.role === 'user' ? { background: 'linear-gradient(135deg, #FF6B35, #E84A0E)', boxShadow: '0 4px 12px rgba(255,107,53,0.18)' } : {}}>
                       {renderMessageContent(msg)}
@@ -429,8 +421,8 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
                   animate={{ opacity: 1, y: 0 }}
                   className="flex justify-start"
                 >
-                  <div className="bg-slate-50 border border-slate-100 rounded-tl-3xl rounded-r-3xl rounded-bl-sm px-4 py-3 flex items-center gap-1.5 shadow-sm">
-                    <span className="text-xs text-slate-400 font-medium mr-1 animate-pulse">E.V.A. écrit...</span>
+                  <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-tl-3xl rounded-r-3xl rounded-bl-sm px-4 py-3 flex items-center gap-1.5 shadow-sm">
+                    <span className="text-xs text-slate-400 dark:text-slate-400 font-medium mr-1 animate-pulse">E.V.A. écrit...</span>
                     {[0, 1, 2].map((i) => (
                       <div key={i} className="h-2.5 w-2.5 rounded-full bg-orange-400 animate-bounce" style={{ animationDelay: `${i * 0.15}s` }} />
                     ))}
@@ -441,11 +433,11 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
             </div>
 
             {/* ── FAQ Suggestions (Custom Dropdown) ── */}
-            <div className="relative z-20 flex-shrink-0 bg-transparent px-4 py-3 sm:px-5">
+            <div className="relative z-20 flex-shrink-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-4 py-3 sm:px-5">
               <div className="relative" onMouseLeave={() => setShowFaqMenu(false)}>
                 <div 
                   onClick={() => setShowFaqMenu(!showFaqMenu)}
-                  className="w-full bg-[#EA580C] text-white text-[14px] font-bold px-5 py-3.5 rounded-2xl flex items-center justify-between cursor-pointer shadow-md hover:bg-[#D94F0A] hover:shadow-lg transition-all duration-300"
+                  className="w-full bg-[#EA580C] text-white text-[14px] font-bold px-5 py-3 rounded-2xl flex items-center justify-between cursor-pointer shadow-md hover:bg-[#D94F0A] hover:shadow-lg transition-all duration-300"
                 >
                   <div className="flex items-center gap-2.5">
                     <FileText size={18} className="text-white" />
@@ -461,7 +453,7 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 5, scale: 0.98 }}
                       transition={{ duration: 0.2 }}
-                      className="absolute bottom-full left-0 right-0 mb-2 bg-white/95 backdrop-blur-xl border border-slate-100 rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.12)] overflow-hidden z-50 flex flex-col max-h-[220px] overflow-y-auto"
+                      className="absolute bottom-full left-0 right-0 mb-2 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-200 dark:border-slate-800 rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.2)] overflow-hidden z-50 flex flex-col max-h-[220px] overflow-y-auto"
                     >
                       {mainFaqs.map((faq, idx) => (
                         <button
@@ -470,7 +462,7 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
                             sendMessage(faq);
                             setShowFaqMenu(false);
                           }}
-                          className={`text-left px-5 py-4 text-[13px] font-semibold text-slate-700 hover:bg-orange-50 hover:text-orange-600 transition-all ${idx !== mainFaqs.length - 1 ? 'border-b border-slate-100' : ''}`}
+                          className={`text-left px-5 py-4 text-[13px] font-semibold text-slate-700 dark:text-slate-200 hover:bg-orange-50 dark:hover:bg-slate-800 hover:text-orange-600 dark:hover:text-orange-400 transition-all ${idx !== mainFaqs.length - 1 ? 'border-b border-slate-100 dark:border-slate-800' : ''}`}
                         >
                           {faq}
                         </button>
@@ -482,7 +474,7 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
             </div>
 
             {/* ── Input ── */}
-            <div className="flex-shrink-0 border-t border-slate-100 bg-white px-4 pb-4 pt-2">
+            <div className="flex-shrink-0 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pb-4 pt-2">
               <form onSubmit={handleFormSubmit} className="relative flex items-center gap-2">
                 <div className="relative flex-1">
                   <input
@@ -491,7 +483,7 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
                     onChange={e => setInput(e.target.value)}
                     placeholder="Posez votre question à E.V.A..."
                     disabled={loading}
-                    className="w-full rounded-full border border-slate-200 bg-slate-50/50 pl-4 pr-12 py-3 text-[14.5px] text-slate-800 placeholder-slate-400 outline-none focus:border-orange-400 focus:bg-white focus:ring-4 focus:ring-orange-100 transition-all duration-300"
+                    className="w-full rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800 pl-4 pr-12 py-3 text-[14.5px] text-slate-800 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 outline-none focus:border-orange-400 focus:bg-white dark:focus:bg-slate-900 focus:ring-4 focus:ring-orange-100 dark:focus:ring-orange-950 transition-all duration-300"
                   />
                   {/* Microphone icon button */}
                   <button
@@ -526,11 +518,11 @@ const FloatingChatbot = ({ variant = 'floating', onCharacterStateChange }) => {
             initial={{ opacity: 0, scale: 0.8, y: 4 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ delay: 0.5, type: 'spring', damping: 20 }}
-            className="absolute -top-12 right-0 whitespace-nowrap text-sm font-semibold px-4 py-2 rounded-2xl group-hover:-translate-y-1 transition-transform"
-            style={{ background: '#ffffff', color: '#1A1A2E', boxShadow: '0 8px 28px rgba(15,23,42,0.12)', border: '1px solid rgba(15,23,42,0.08)' }}>
+            className="absolute -top-12 right-0 whitespace-nowrap text-sm font-semibold px-4 py-2 rounded-2xl group-hover:-translate-y-1 transition-transform border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 shadow-xl"
+          >
             <MessageSquare size={12} className="inline mr-1 text-orange-500" />
             Une question ? 👋
-            <div className="absolute -bottom-1 right-6 w-2 h-2 rotate-45" style={{ background: '#ffffff' }} />
+            <div className="absolute -bottom-1 right-6 w-2 h-2 rotate-45 bg-white dark:bg-slate-900" />
           </motion.div>
 
           {/* Avatar circle */}

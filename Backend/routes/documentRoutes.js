@@ -34,8 +34,8 @@ router.get('/my', protect, asyncWrapper(async (req, res) => {
   res.status(200).json({ success: true, data: docs });
 }));
 
-// Admin: get all documents
-router.get('/', protect, restrictTo('admin'), asyncWrapper(async (req, res) => {
+// Admin & Commercial: get all documents or filter by application
+router.get('/', protect, restrictTo('admin', 'commercial'), asyncWrapper(async (req, res) => {
   const filter = {};
   if (req.query.application) filter.application = req.query.application;
   const docs = await Document.find(filter).populate('owner', 'firstName lastName email').sort({ createdAt: -1 });

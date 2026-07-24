@@ -159,21 +159,19 @@ const sendApplicationConfirmation = async (user, application) => {
   });
 };
 
-/**
- * Send a validation (acceptance) email.
- */
-const sendApplicationValidation = async (user, application) => {
+const sendApplicationValidation = async (user, application, customMessage = '', customSubject = '') => {
   const html = loadTemplate('validation', {
     firstName: user.firstName,
     referenceNumber: application.referenceNumber,
     program: application.desiredProgram,
-    nextStepsUrl: `${process.env.CLIENT_URL}/my-application`,
+    customMessage: customMessage || 'Nous avons le plaisir de vous informer que votre dossier d\'admission a été retenu.',
+    nextStepsUrl: `${process.env.CLIENT_URL || 'http://localhost:5173'}/my-application`,
     year: new Date().getFullYear(),
   });
 
   return sendEmail({
     to: user.email,
-    subject: `🎉 Félicitations ! Votre dossier a été validé — ${application.referenceNumber}`,
+    subject: customSubject || `🎉 Félicitations ! Votre dossier a été validé — ${application.referenceNumber}`,
     html,
     templateName: 'validation',
     recipientId: user._id,
@@ -181,22 +179,19 @@ const sendApplicationValidation = async (user, application) => {
   });
 };
 
-/**
- * Send a rejection email.
- */
-const sendApplicationRejection = async (user, application, reason = '') => {
+const sendApplicationRejection = async (user, application, reason = '', customSubject = '') => {
   const html = loadTemplate('rejection', {
     firstName: user.firstName,
     referenceNumber: application.referenceNumber,
     program: application.desiredProgram,
     reason: reason || 'Votre dossier ne correspond pas aux critères requis pour cette année.',
-    contactUrl: `${process.env.CLIENT_URL}/contact`,
+    contactUrl: `${process.env.CLIENT_URL || 'http://localhost:5173'}/contact`,
     year: new Date().getFullYear(),
   });
 
   return sendEmail({
     to: user.email,
-    subject: `Décision sur votre dossier — ${application.referenceNumber}`,
+    subject: customSubject || `Décision sur votre dossier — ${application.referenceNumber}`,
     html,
     templateName: 'rejection',
     recipientId: user._id,

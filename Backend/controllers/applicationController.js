@@ -403,14 +403,16 @@ const updateComment = asyncWrapper(async (req, res, next) => {
 // @access  Private/Admin
 // ─────────────────────────────────────────────
 const sendDecisionEmail = asyncWrapper(async (req, res, next) => {
-  const { decision } = req.body; // 'admission' or 'rejection'
+  const { decision, subject, customMessage } = req.body; // 'admission' or 'refus' / 'rejection'
   const application = await Application.findById(req.params.id).populate('applicant');
   
   if (!application) {
     return next(new AppError('Application not found.', 404));
   }
 
-  // Update status to email_sent
+  const isAdmission = decision === 'admission';
+
+  // Update status to email_sent & record audit trail
   application.status = 'email_sent';
   application.reviewedBy = req.user._id;
   application.reviewedAt = new Date();
@@ -419,19 +421,28 @@ const sendDecisionEmail = asyncWrapper(async (req, res, next) => {
   application.statusHistory.push({
     status: 'email_sent',
     changedBy: req.user._id,
-    note: `E-mail de ${decision} envoyé`,
+    note: `E-mail d'${isAdmission ? 'admission' : 'refus'} validé et envoyé au candidat (${application.applicant?.email || 'email'})`,
     changedAt: new Date(),
   });
 
   await application.save();
 
-  // In a real scenario, emailService would be called here:
-  // if (decision === 'admission') emailService.sendApplicationValidation(...);
-  // else emailService.sendApplicationRejection(...);
+  // Send real/templated email notification via emailService
+  try {
+    if (application.applicant && application.applicant.email) {
+      if (isAdmission) {
+        await emailService.sendApplicationValidation(application.applicant, application, customMessage, subject);
+      } else {
+        await emailService.sendApplicationRejection(application.applicant, application, customMessage, subject);
+      }
+    }
+  } catch (emailErr) {
+    logger.warn(`Email sending notice: ${emailErr.message}`);
+  }
   
   res.status(200).json({
     success: true,
-    message: `E-mail envoyé avec succès et statut mis à jour.`,
+    message: `E-mail d'${isAdmission ? 'admission' : 'refus'} envoyé avec succès et statut mis à jour.`,
     data: application,
   });
 });

@@ -4,13 +4,22 @@ const User = require('./models/User');
 
 dotenv.config();
 
-mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true })
-  .then(async () => {
-    console.log('Connected to DB');
+const run = async () => {
+  try {
+    try {
+      await mongoose.connect(process.env.MONGO_URI, { serverSelectionTimeoutMS: 2000 });
+      console.log('Connected to local DB');
+    } catch {
+      const { MongoMemoryServer } = require('mongodb-memory-server');
+      const mongoServer = await MongoMemoryServer.create();
+      await mongoose.connect(mongoServer.getUri());
+      console.log('Connected to In-Memory DB');
+    }
+
+    // 1. Admin
     const admin = await User.findOne({ email: 'admin@estem.ma' });
     if (!admin) {
-      console.log('Admin user NOT FOUND. Creating one...');
-      const newAdmin = await User.create({
+      await User.create({
         firstName: 'Admin',
         lastName: 'ESTEM',
         email: 'admin@estem.ma',
@@ -18,17 +27,36 @@ mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopol
         role: 'admin',
         isActive: true
       });
-      console.log('Admin created:', newAdmin.email);
+      console.log('✅ Admin user created: admin@estem.ma / password123');
     } else {
-      console.log('Admin user exists:', admin.email, 'Role:', admin.role);
-      // Let's reset the password to '12345678' just in case
-      admin.password = '12345678';
+      admin.password = 'password123';
       await admin.save();
-      console.log('Admin password reset to 12345678');
+      console.log('✅ Admin user password updated to password123');
     }
+
+    // 2. Commercial
+    const comm = await User.findOne({ email: 'commercial@estem.ma' });
+    if (!comm) {
+      await User.create({
+        firstName: 'Salma',
+        lastName: 'Commerciale',
+        email: 'commercial@estem.ma',
+        password: 'password123',
+        role: 'commercial',
+        isActive: true
+      });
+      console.log('✅ Commercial user created: commercial@estem.ma / password123');
+    } else {
+      comm.password = 'password123';
+      await comm.save();
+      console.log('✅ Commercial user password updated to password123');
+    }
+
     process.exit(0);
-  })
-  .catch(err => {
+  } catch (err) {
     console.error('Error:', err);
     process.exit(1);
-  });
+  }
+};
+
+run();

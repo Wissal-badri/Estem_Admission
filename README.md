@@ -293,6 +293,7 @@ OPENAI_API_KEY=sk-votre-cle-openai
 
 | Fichier | Description |
 |---|---|
+| [details_de_fichiers.md](details_de_fichiers.md) | Documentation détaillée de chaque fichier du projet |
 | [Rules/README.md](Rules/README.md) | Vue d'ensemble et architecture du projet |
 | [Rules/FEATURES.md](Rules/FEATURES.md) | Spécifications détaillées de toutes les fonctionnalités |
 | [Rules/ProjectRules.md](Rules/ProjectRules.md) | Standards de code, conventions et règles à respecter |

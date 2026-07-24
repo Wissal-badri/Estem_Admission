@@ -33,6 +33,6 @@ router.get('/:id', getApplicationById);
 router.put('/:id/status', restrictTo('admin', 'commercial'), updateApplicationStatus);
 router.post('/:id/comment', restrictTo('admin', 'commercial'), addComment);
 router.put('/:id/comment/:commentId', restrictTo('admin', 'commercial'), updateComment);
-router.post('/:id/send-decision', restrictTo('commercial'), sendDecisionEmail);
+router.post('/:id/send-decision', restrictTo('admin', 'commercial'), sendDecisionEmail);
 
 module.exports = router;

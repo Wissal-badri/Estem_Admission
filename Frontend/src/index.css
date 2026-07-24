@@ -40,6 +40,8 @@
   --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
 }
 
+@variant dark (&:where(.dark, .dark *));
+
 :root {
   --primary: #F05A1E;
   --primary-dark: #D94A10;
@@ -47,42 +49,52 @@
   --charcoal: #1A1A2E;
   --slate: #4A4A6A;
   --bg-primary: #F8F9FF;
-  --text-primary: #1A1A2E;
-  --text-secondary: #4A4A6A;
+  --bg-secondary: #FFFFFF;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
   --card-bg: #FFFFFF;
-  --card-border: rgba(26, 26, 46, 0.06);
+  --card-border: rgba(226, 232, 240, 0.8);
   --input-bg: #FFFFFF;
-  --input-border: #C8C8E0;
-  --input-placeholder: #9898C0;
-  --header-bg: rgba(255, 255, 255, 0.8);
-  --header-border: #EAEAF4;
-  --label-color: #36365A;
-  --divider-color: #C8C8E0;
+  --input-border: #CBD5E1;
+  --input-placeholder: #94A3B8;
+  --header-bg: rgba(255, 255, 255, 0.85);
+  --header-border: #E2E8F0;
+  --sidebar-bg: #FFFFFF;
+  --sidebar-border: #E2E8F0;
+  --dropdown-bg: #FFFFFF;
+  --dropdown-border: #E2E8F0;
+  --label-color: #334155;
+  --divider-color: #E2E8F0;
   --glass-bg: rgba(255, 255, 255, 0.7);
   --glass-border: rgba(255, 255, 255, 0.5);
-  --btn-ghost-border: #C8C8E0;
-  --btn-ghost-color: #4A4A6A;
-  --btn-ghost-hover-bg: #F5F5FA;
+  --btn-ghost-border: #CBD5E1;
+  --btn-ghost-color: #475569;
+  --btn-ghost-hover-bg: #F1F5F9;
 }
 
 html.dark {
-  --bg-primary: #0F0F1E;
-  --text-primary: #F5F5FA;
-  --text-secondary: #9898C0;
-  --card-bg: #1A1A2E;
-  --card-border: rgba(255, 255, 255, 0.08);
-  --input-bg: #26264A;
-  --input-border: #4A4A6A;
-  --input-placeholder: #6868A0;
-  --header-bg: rgba(26, 26, 46, 0.8);
-  --header-border: rgba(255, 255, 255, 0.08);
-  --label-color: #C8C8E0;
-  --divider-color: #4A4A6A;
-  --glass-bg: rgba(26, 26, 46, 0.7);
-  --glass-border: rgba(255, 255, 255, 0.1);
-  --btn-ghost-border: #4A4A6A;
-  --btn-ghost-color: #C8C8E0;
-  --btn-ghost-hover-bg: #26264A;
+  --bg-primary: #0B0F19;
+  --bg-secondary: #111827;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --card-bg: #111827;
+  --card-border: rgba(51, 65, 85, 0.6);
+  --input-bg: #1F2937;
+  --input-border: #374151;
+  --input-placeholder: #6B7280;
+  --header-bg: rgba(17, 24, 39, 0.85);
+  --header-border: #1F2937;
+  --sidebar-bg: #111827;
+  --sidebar-border: #1F2937;
+  --dropdown-bg: #111827;
+  --dropdown-border: #1F2937;
+  --label-color: #CBD5E1;
+  --divider-color: #1F2937;
+  --glass-bg: rgba(17, 24, 39, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --btn-ghost-border: #374151;
+  --btn-ghost-color: #CBD5E1;
+  --btn-ghost-hover-bg: #1F2937;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -209,7 +221,7 @@ label,
     letter-spacing: 0.02em;
   }
 
-  .form-input {
+  .form-input, .input-field, .input {
     width: 100%;
     padding: 10px 14px;
     border-radius: 8px;
@@ -220,6 +232,11 @@ label,
     font-family: var(--font-sans);
     transition: border-color 0.18s ease, box-shadow 0.18s ease;
     outline: none;
+  }
+  .form-input::placeholder, .input-field::placeholder, .input::placeholder { color: var(--input-placeholder); }
+  .form-input option, .input-field option, .input option {
+    background-color: var(--card-bg);
+    color: var(--text-primary);
   }
   .form-input::placeholder { color: var(--input-placeholder); }
   .form-input:focus {
@@ -300,18 +317,22 @@ label,
     animation: spin 0.7s linear infinite;
   }
 
+  .bg-surface {
+    background-color: var(--bg-primary);
+  }
+
   .sidebar {
     width: 260px;
     min-height: 100vh;
-    background: #ffffff;
+    background: var(--sidebar-bg);
     display: flex;
     flex-direction: column;
     position: fixed;
     top: 0; left: 0;
     z-index: 50;
-    transition: transform 0.3s ease;
+    transition: transform 0.3s ease, background 0.25s ease;
     box-shadow: 5px 0 30px rgba(15, 23, 42, 0.06);
-    border-right: 1px solid rgba(226, 232, 240, 0.8);
+    border-right: 1px solid var(--sidebar-border);
   }
 
   .nav-link {
@@ -322,22 +343,23 @@ label,
     border-radius: 14px;
     font-size: 14px;
     font-weight: 500;
-    color: #475569;
+    color: var(--text-secondary);
     text-decoration: none;
     transition: all 0.18s ease;
     cursor: pointer;
   }
-  .nav-link:hover { background: rgba(248, 113, 58, 0.12); color: #1f2937; }
+  .nav-link:hover { background: rgba(248, 113, 58, 0.12); color: var(--text-primary); }
   .nav-link.active {
     background: rgba(248, 113, 58, 0.16);
-    color: #c2410c;
+    color: #F05A1E;
     font-weight: 600;
   }
-  .nav-link.active .nav-icon { color: #ea580c; }
+  .nav-link.active .nav-icon { color: #F05A1E; }
 
   .admin-header {
-    background: rgba(255, 255, 255, 0.94);
-    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--header-border);
+    backdrop-filter: blur(12px);
   }
 
   /* ── E.V.A. Character Image ── */

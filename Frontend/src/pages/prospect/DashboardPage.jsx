@@ -76,14 +76,14 @@ const ProspectDashboardPage = () => {
         {/* ── Application Status Card ───────────────────────────── */}
         <div>
           <div className="flex items-center justify-between mb-4">
-            <h2 className="section-title text-xl">État de ma candidature</h2>
-            <Link to="/application" className="text-primary-500 hover:text-primary-600 text-sm font-semibold flex items-center gap-1 transition-colors">
+            <h2 className="section-title text-xl text-slate-900 dark:text-slate-100">État de ma candidature</h2>
+            <Link to="/application" className="text-primary-500 hover:text-primary-600 dark:text-primary-400 text-sm font-semibold flex items-center gap-1 transition-colors">
               Voir les détails <ArrowRight size={14} />
             </Link>
           </div>
 
           {loadingApp ? (
-            <div className="card h-32 flex items-center justify-center">
+            <div className="card dark:bg-slate-900 dark:border-slate-800 h-32 flex items-center justify-center">
               <div className="spinner" />
             </div>
           ) : application ? (
@@ -91,22 +91,22 @@ const ProspectDashboardPage = () => {
               const cfg = statusConfig[application.status] || statusConfig.pending;
               const StatusIcon = cfg.icon;
               return (
-                <div className={`card ${cfg.bg} border ${cfg.border}`}>
+                <div className={`card ${cfg.bg} dark:bg-slate-900 border ${cfg.border} dark:border-slate-800`}>
                   <div className="flex items-start justify-between">
                     <div className="flex items-center gap-4">
-                      <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${cfg.bg} border ${cfg.border}`}>
-                        <StatusIcon size={22} className="text-charcoal-600" />
+                      <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${cfg.bg} dark:bg-slate-800 border ${cfg.border} dark:border-slate-700`}>
+                        <StatusIcon size={22} className="text-slate-700 dark:text-slate-200" />
                       </div>
                       <div>
                         <div className="flex items-center gap-2 mb-1">
                           <span className={`badge ${cfg.color}`}>{cfg.label}</span>
-                          <span className="text-xs text-charcoal-400">Réf. {application.referenceNumber}</span>
+                          <span className="text-xs text-slate-400 dark:text-slate-500">Réf. {application.referenceNumber}</span>
                         </div>
-                        <p className="font-semibold text-charcoal-800">{application.desiredProgram}</p>
-                        <p className="text-xs text-charcoal-400 mt-0.5">Année académique : {application.academicYear}</p>
+                        <p className="font-semibold text-slate-900 dark:text-slate-100">{application.desiredProgram}</p>
+                        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Année académique : {application.academicYear}</p>
                       </div>
                     </div>
-                    <Link to="/application" className="btn btn-sm btn-outline hidden sm:flex">
+                    <Link to="/application" className="btn btn-sm btn-outline dark:border-primary-500 dark:text-primary-400 hidden sm:flex">
                       Consulter <ArrowRight size={13} />
                     </Link>
                   </div>
@@ -114,17 +114,17 @@ const ProspectDashboardPage = () => {
               );
             })()
           ) : (
-            <div className="relative overflow-hidden rounded-2xl border-2 border-dashed border-primary-200 bg-gradient-to-r from-primary-50 to-white flex flex-col sm:flex-row items-center gap-8 p-8 transition-all hover:border-primary-400 hover:shadow-lg">
-              <div className="absolute top-0 right-0 w-64 h-64 bg-primary-100 rounded-full blur-3xl opacity-50 -mr-20 -mt-20"></div>
+            <div className="relative overflow-hidden rounded-2xl border-2 border-dashed border-primary-200 dark:border-primary-900/50 bg-gradient-to-r from-primary-50 to-white dark:from-primary-950/30 dark:to-slate-900 flex flex-col sm:flex-row items-center gap-8 p-8 transition-all hover:border-primary-400 hover:shadow-lg">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-primary-100/50 dark:bg-primary-900/20 rounded-full blur-3xl opacity-50 -mr-20 -mt-20"></div>
               
-              <div className="relative w-20 h-20 rounded-2xl bg-white shadow-xl shadow-primary-500/10 flex items-center justify-center flex-shrink-0 border border-primary-100 transform rotate-3 transition-transform hover:rotate-0">
-                <div className="absolute -top-2 -right-2 w-6 h-6 bg-emerald-400 rounded-full border-2 border-white animate-pulse"></div>
-                <FileText size={36} className="text-primary-500" />
+              <div className="relative w-20 h-20 rounded-2xl bg-white dark:bg-slate-800 shadow-xl shadow-primary-500/10 flex items-center justify-center flex-shrink-0 border border-primary-100 dark:border-slate-700 transform rotate-3 transition-transform hover:rotate-0">
+                <div className="absolute -top-2 -right-2 w-6 h-6 bg-emerald-400 rounded-full border-2 border-white dark:border-slate-800 animate-pulse"></div>
+                <FileText size={36} className="text-primary-500 dark:text-primary-400" />
               </div>
               
               <div className="relative text-center sm:text-left flex-1">
-                <h3 className="text-xl font-bold text-charcoal-900 mb-2 font-display">Prêt à nous rejoindre ?</h3>
-                <p className="text-charcoal-500 mb-6 leading-relaxed">
+                <h3 className="text-xl font-bold text-slate-900 dark:text-slate-100 mb-2 font-display">Prêt à nous rejoindre ?</h3>
+                <p className="text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
                   Votre parcours vers l'excellence commence ici. Préparez vos documents et déposez votre dossier d'admission en quelques minutes.
                 </p>
                 <Link to="/application" className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-xl font-semibold shadow-lg shadow-primary-500/30 hover:shadow-primary-500/50 transition-all hover:-translate-y-1 group">
@@ -140,20 +140,20 @@ const ProspectDashboardPage = () => {
 
         {/* ── Quick Actions ─────────────────────────────────────── */}
         <div>
-          <h2 className="section-title text-xl mb-4">Accès rapide</h2>
+          <h2 className="section-title text-xl text-slate-900 dark:text-slate-100 mb-4">Accès rapide</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {quickActions.map(({ to, icon: Icon, label, desc, color }) => (
               <Link
                 key={to}
                 to={to}
-                className="card group hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                className="card dark:bg-slate-900 dark:border-slate-800 group hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
               >
                 <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${color} flex items-center justify-center mb-3 shadow-md transition-transform group-hover:scale-110`}>
                   <Icon size={18} className="text-white" />
                 </div>
-                <h3 className="font-semibold text-charcoal-800 text-sm mb-1">{label}</h3>
-                <p className="text-xs text-charcoal-400 leading-relaxed">{desc}</p>
-                <div className="flex items-center gap-1 mt-3 text-primary-500 text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
+                <h3 className="font-semibold text-slate-900 dark:text-slate-100 text-sm mb-1">{label}</h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">{desc}</p>
+                <div className="flex items-center gap-1 mt-3 text-primary-500 dark:text-primary-400 text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
                   Accéder <ArrowRight size={11} />
                 </div>
               </Link>
@@ -162,15 +162,15 @@ const ProspectDashboardPage = () => {
         </div>
 
         {/* ── Info Banner ───────────────────────────────────────── */}
-        <div className="rounded-xl bg-primary-50 border border-primary-100 p-5 flex items-center gap-4">
-          <div className="w-10 h-10 rounded-xl bg-primary-100 flex items-center justify-center flex-shrink-0">
-            <Bell size={18} className="text-primary-600" />
+        <div className="rounded-xl bg-primary-50 dark:bg-primary-950/40 border border-primary-100 dark:border-primary-900/50 p-5 flex items-center gap-4">
+          <div className="w-10 h-10 rounded-xl bg-primary-100 dark:bg-primary-900/50 flex items-center justify-center flex-shrink-0">
+            <Bell size={18} className="text-primary-600 dark:text-primary-400" />
           </div>
           <div>
-            <p className="text-sm font-semibold text-charcoal-800 mb-0.5">Besoin d'aide ?</p>
-            <p className="text-xs text-charcoal-500">
+            <p className="text-sm font-semibold text-slate-900 dark:text-slate-100 mb-0.5">Besoin d'aide ?</p>
+            <p className="text-xs text-slate-600 dark:text-slate-300">
               Notre assistant IA est disponible 24h/24 pour répondre à vos questions. Vous pouvez aussi nous contacter à{' '}
-              <a href="mailto:admission@estem.ma" className="text-primary-500 font-medium hover:underline">admission@estem.ma</a>
+              <a href="mailto:admission@estem.ma" className="text-primary-500 dark:text-primary-400 font-medium hover:underline">admission@estem.ma</a>
             </p>
           </div>
           <Link to="/chat" className="btn btn-sm btn-primary ml-auto hidden sm:flex flex-shrink-0">
