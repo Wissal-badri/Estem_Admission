@@ -637,7 +637,7 @@ export const ApplicationDetailsModal = ({ isOpen, onClose, applicationId, onStat
 
       {/* ── Sub-Modal: Interactive Email Verification & Preview ────────── */}
       {emailPreviewModal.isOpen && (
-        <div className="fixed inset-0 z-[120] flex items-center justify-center p-4">
+        <div className="fixed inset-0 z-[10050] flex items-center justify-center p-4">
           <div className="absolute inset-0 bg-slate-900/75 backdrop-blur-sm" onClick={() => setEmailPreviewModal(prev => ({ ...prev, isOpen: false }))}></div>
           <div className="relative bg-white dark:bg-slate-900 rounded-3xl shadow-2xl w-full max-w-2xl overflow-hidden border border-slate-200 dark:border-slate-800 animate-fade-in-up flex flex-col max-h-[90vh]">
 
