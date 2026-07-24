@@ -301,10 +301,8 @@ Le frontend est développé en **React 18**, configuré avec **Vite** et stylis�
   * **Rôle** : Modal de consultation et de traitement complet d'une candidature.
   * **Description** : Composant clé pour les rôles Admin et Commercial :
     * **Consultation complète** : Informations personnelles, parcours académique, notes déclarées et consultation/téléchargement des pièces justificatives.
-    * **Historique des commentaires internes** : Ajout et modification de notes internes entre membres de l'équipe admission.
-    * **Workflow d'Admission à 2 Étapes** : 
-      1. **Étape 1 (OK Admin)** : L'Admin doit d'abord accorder son approbation (`OK Admin` -> statut `Validé`).
-      2. **Étape 2 (Commercial)** : Tant que l'OK Admin n'est pas accordé, l'envoi d'e-mail d'admission reste verrouillé pour le commercial. Une fois validé, le bouton se déverrouille.
+    * **Historique des commentaires internes** : L'Admin saisit ses consignes d'évaluation (acceptation/refus/remarques) dans les commentaires internes.
+    * **Workflow d'Admission Simplifié** : Le Commercial consulte la consigne laissée par l'Admin dans la zone de commentaires internes et procède directement à l'envoi de la décision appropriée.
     * **Aperçu & Vérification Interactive avant envoi** : Ouvre une sous-fenêtre permettant de personnaliser l'objet et le texte du message et de vérifier le rendu du gabarit visuel officiel ESTEM avant d'exécuter l'envoi au candidat.
 
 ---

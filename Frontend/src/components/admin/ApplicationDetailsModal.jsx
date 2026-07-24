@@ -136,21 +136,6 @@ export const ApplicationDetailsModal = ({ isOpen, onClose, applicationId, onStat
     }
   };
 
-  const handleAdminApproveOK = async () => {
-    setIsUpdating(true);
-    try {
-      await api.put(`/applications/${applicationId}/status`, { status: 'validated' });
-      toast.success('Validation (OK Admin) accordée avec succès ! Le commercial peut désormais envoyer l\'e-mail d\'admission.');
-      await fetchDetails();
-      if (onStatusUpdate) onStatusUpdate();
-    } catch (err) {
-      console.error('Error approving application by Admin:', err);
-      toast.error('Erreur lors de la validation par l\'admin.');
-    } finally {
-      setIsUpdating(false);
-    }
-  };
-
   const handleDownloadDoc = (doc) => {
     const url = `${import.meta.env.VITE_API_URL?.replace('/api', '') || 'http://localhost:5000'}/uploads/${doc.storedName}`;
     const link = document.createElement('a');
@@ -442,52 +427,20 @@ export const ApplicationDetailsModal = ({ isOpen, onClose, applicationId, onStat
                           <Mail size={16} className="text-orange-400" /> Action Commerciale / E-mail
                         </h3>
                         <span className="text-[10px] font-semibold bg-white/10 px-2 py-0.5 rounded-md text-slate-300">
-                          {userRole === 'admin' ? 'Admin & Commercial' : 'Commercial'}
+                          {userRole === 'admin' ? 'Admin et Commercial' : 'Commercial'}
                         </span>
                       </div>
 
-                      {/* Step 1: Admin OK Validation Banner & Action (Admin Only) */}
-                      {userRole === 'admin' && (
-                        <div className="p-3 rounded-xl bg-slate-800/80 border border-slate-700/80 space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="text-xs font-bold text-amber-400 flex items-center gap-1.5">
-                              <ShieldCheck size={15} /> Étape 1 : Validation Admin (OK Admin)
-                            </span>
-                            <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${(app?.status === 'validated' || app?.status === 'email_sent')
-                                ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
-                                : 'bg-amber-500/20 text-amber-300 border border-amber-500/30'
-                              }`}>
-                              {(app?.status === 'validated' || app?.status === 'email_sent') ? '✅ OK Admin Accordé' : '⏳ En attente OK Admin'}
-                            </span>
-                          </div>
-
-                          {(app?.status !== 'validated' && app?.status !== 'email_sent') ? (
-                            <button
-                              onClick={handleAdminApproveOK}
-                              disabled={isUpdating}
-                              className="w-full py-2 px-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs shadow-md shadow-amber-500/20 flex items-center justify-center gap-1.5 transition-all disabled:opacity-50 cursor-pointer"
-                            >
-                              <CheckCircle size={14} /> Accorder l&apos;OK Admin (Valider le Dossier)
-                            </button>
-                          ) : (
-                            <p className="text-[11px] text-emerald-300 font-medium">
-                              L&apos;Admin a validé cette candidature. Le commercial peut maintenant envoyer l&apos;e-mail d&apos;admission.
-                            </p>
-                          )}
-                        </div>
-                      )}
-
                       <p className="text-xs text-slate-300 leading-relaxed">
-                        L&apos;envoi d&apos;un e-mail d&apos;admission nécessite d&apos;abord l&apos;accord <strong className="text-amber-400">&quot;OK Admin&quot;</strong>.
+                        💡 Consultez les <strong className="text-amber-400">commentaires internes</strong> ci-dessous pour connaître les consignes de l&apos;Administration avant de prévisualiser et envoyer l&apos;e-mail.
                       </p>
 
-                      {/* Step 2: Email Action Buttons */}
+                      {/* Email Action Buttons */}
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <button
                           onClick={() => handleOpenEmailPreview('admission')}
-                          disabled={isUpdating || (userRole === 'commercial' && app?.status !== 'validated' && app?.status !== 'email_sent')}
-                          title={(userRole === 'commercial' && app?.status !== 'validated' && app?.status !== 'email_sent') ? "L'Admin doit d'abord accorder son OK" : "Prévisualiser et envoyer l'e-mail"}
-                          className="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md shadow-emerald-600/20 flex items-center justify-center gap-1.5 transition-all disabled:opacity-40 disabled:hover:bg-emerald-600 disabled:cursor-not-allowed active:scale-95 cursor-pointer"
+                          disabled={isUpdating}
+                          className="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md shadow-emerald-600/20 flex items-center justify-center gap-1.5 transition-all disabled:opacity-50 active:scale-95 cursor-pointer"
                         >
                           <CheckCircle size={14} /> Prévisualiser E-mail d&apos;Admission
                         </button>
@@ -499,14 +452,6 @@ export const ApplicationDetailsModal = ({ isOpen, onClose, applicationId, onStat
                           <XCircle size={14} /> Prévisualiser E-mail de Refus
                         </button>
                       </div>
-
-                      {/* Warning Notice for Commercial if OK Admin is missing */}
-                      {userRole === 'commercial' && app?.status !== 'validated' && app?.status !== 'email_sent' && (
-                        <div className="p-2.5 rounded-xl bg-amber-950/60 border border-amber-800/80 text-amber-300 text-xs font-medium flex items-center gap-2">
-                          <AlertCircle size={15} className="shrink-0 text-amber-400" />
-                          <span>🔒 L&apos;Admin doit d&apos;abord accorder son <strong>OK Admin</strong> avant que vous ne puissiez envoyer l&apos;e-mail d&apos;admission.</span>
-                        </div>
-                      )}
 
                       {/* Live Email Action Notice Banner */}
                       {lastEmailNotice && (
